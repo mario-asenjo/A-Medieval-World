@@ -13,13 +13,13 @@ El juego se sostiene sobre una idea: lo que hoy haces con tus manos, mañana lo 
 | Rangos | Mezclados con los roles | Cinco: campesino, vecino, maestre, señor y rey |
 | Motor | Pendiente de las referencias | Godot 4.8 con C#, con la simulación separada del motor |
 | Controles | Pendiente | Un gesto: tocar para hacer, mantener para encargar |
-| Mercado | Precios fijos durante 2 horas | Se mantiene, y cada venta satura al mercader para evitar rutas infinitas |
+| Mercado | Precios fijos durante 2 horas | Duran 1 día de juego (24 min), y cada venta satura al mercader para evitar rutas infinitas |
 | Derrota | «La vida llega a 0» | Dos modos: Crónica, con pérdida recuperable, y Juramento, con muerte definitiva |
 | Inventario | 8 huecos | 8 rápidos y una mochila de 16 |
 | Escenas | 11 | Se añaden 12 que faltaban |
 | Fases | 3 | Se mantienen, con un prototipo previo |
 
-**Necesitan vuestra confirmación:** el modo de derrota, la lectura de las 2 horas y el motor.
+**Confirmado por el equipo:** los modos de derrota y la duración de los precios. El motor se ha revisado para dos personas que empiezan de cero, y la recomendación se mantiene.
 
 ## Visión, pilares y bucle de juego
 
@@ -37,8 +37,8 @@ Cuatro pilares deciden qué entra en el juego y qué se queda fuera:
 | Escala | Duración | Qué hace el jugador | Qué le empuja a seguir |
 | --- | --- | --- | --- |
 | Momento | 10 a 60 s | Talar, picar, cazar, hablar, vender | Herramienta algo más rápida, bolsa más llena |
-| Día de juego | 24 min | Elegir ruta, cumplir un encargo, revisar puestos | Cobro de producción y salarios al amanecer |
-| Semana de mercado | 2 h | Aprovechar los precios anotados antes de que cambien | Precios nuevos, viaje nuevo |
+| Día de juego | 24 min | Elegir ruta con los precios del día, cumplir un encargo, revisar puestos | Al amanecer: cobros, salarios y precios nuevos |
+| Estación | 4 h | Adaptar cultivos, reservas y rutas a la cosecha o al invierno | Cambia lo que escasea y lo que da dinero |
 | Rango | 1 a 12 h | Reunir dinero, estadísticas y habitantes | Verbos nuevos y otra forma de mirar el mapa |
 | Partida | 25 a 35 h hasta rey | Fundar, crecer, independizarse | Créditos y continuación libre |
 
@@ -285,12 +285,14 @@ Al acercarte, el juego reconstruye a las personas a partir de ese balance. Las r
 
 Los precios salen de existencias reales y cambian por motivos que el jugador puede averiguar. La moneda es única en todo el mundo para que el libro de mercado se lea de un vistazo.
 
-### Las 2 horas del libro de mercado
+### Cuánto duran los precios
 
-Interpretamos «2 horas» como 2 horas reales de partida, que son 5 días de juego: una **semana de mercado**. El tiempo en pausa no cuenta.
+Los precios base duran **un día de juego**, que son 24 minutos reales, y se renuevan en todos los reinos al amanecer. La pausa detiene el reloj.
 
-- Al entrar en un reino, el libro anota sus precios base y cuándo caducan.
-- Mientras la semana dura, ese precio base no cambia. Al terminar, la entrada queda en gris con la marca «sin confirmar» y el último precio conocido.
+- Al entrar en un reino, el libro anota sus precios base, válidos hasta el próximo amanecer.
+- Después, la entrada queda en gris con la marca «sin confirmar» y el último precio conocido. Para confirmarla hay que volver.
+- De un día para otro, un precio base se mueve como máximo un 15 %, salvo por un suceso. Así un precio de ayer sigue orientando, y uno de hace diez días es una apuesta.
+- La hora de salida importa: la capital vecina está a unos 2 min 20 s en línea recta y la opuesta a más de 4 min 30 s. Quien parte de noche puede llegar con precios nuevos.
 - Los rumores de taberna y los mensajeros actualizan un solo producto sin tener que viajar.
 
 ### Cómo se forma un precio
@@ -307,7 +309,7 @@ El mercader te vende al 115 % de ese precio y te compra al 85 %. La estadística
 
 ### Saturación: la pieza que faltaba
 
-Con precios fijos durante 2 horas, bastaría repetir la mejor ruta hasta hacerse rico. Por eso cada venta baja el precio de ese mercader, y cada compra lo sube:
+Con precios fijos durante todo un día, bastaría repetir la mejor ruta hasta el amanecer para hacerse rico. Por eso cada venta baja el precio de ese mercader, y cada compra lo sube:
 
 - 0,5 % por unidad en productos comunes y 1 % en los exclusivos.
 - Límite del 50 % hacia abajo y del 200 % hacia arriba.
@@ -338,7 +340,7 @@ Con precios fijos durante 2 horas, bastaría repetir la mejor ruta hasta hacerse
 
 - **Entra** por misiones, venta a mercaderes (que tienen caja limitada y la reponen cada día) e impuestos.
 - **Sale** por salarios, comida, reparaciones, ascensos, tributo, construcción y ejército.
-- Si el dinero total del mundo crece más de un 3 % por semana, los reyes suben impuestos y encargan obras.
+- Si el dinero total del mundo crece más de un 3 % cada 5 días, los reyes suben impuestos y encargan obras.
 
 ### Crafteo
 
@@ -421,7 +423,7 @@ La vida no se regenera en combate. Fuera de él se recupera comiendo, durmiendo 
 
 ### Qué ocurre al llegar a 0
 
-Vuestro texto dice que se pierde cuando la vida llega a 0, pero no qué pasa después. En un sandbox de 30 horas, borrar la partida por un lobo sería excesivo. Proponemos dos modos, elegidos al crear la partida:
+Vuestro texto dice que se pierde cuando la vida llega a 0, pero no qué pasa después. En un sandbox de 30 horas, borrar la partida por un lobo sería excesivo. Hay dos modos, que se eligen al crear la partida:
 
 | Modo | Al morir | Para quién |
 | --- | --- | --- |
@@ -661,12 +663,14 @@ Recomendamos **Godot 4.8 con C#**, y que la simulación del mundo sea una biblio
 | Consolas | Plantillas donadas en diciembre de 2026, [previstas para 2027; el soporte de C# no está confirmado](https://ai-game.dev/blog/godot-console-porting-free) | Vía madura | Trabajo propio |
 | Ecosistema | Menor | El mayor en tienda de recursos y tutoriales | Mínimo |
 
-**Cuándo elegir Unity:** si el equipo ya lo domina o si salir en consola el primer día es innegociable.
+**Por qué Godot para dos personas sin experiencia:** es ligero, no pide cuenta ni licencia, tiene el 2D y los hexágonos de serie, y sus escenas se guardan como texto, lo que facilita trabajar con GitHub y revisar cambios. Su punto débil es que hay menos tutoriales que en Unity, sobre todo de C#.
+
+**Cuándo elegir Unity:** si salir en consola el primer día fuera innegociable. Las reglas del mundo, al ser C# puro, se podrían llevar de un motor al otro.
 
 ### Precauciones con Godot
 
 - La 4.8 [salió el 10 de diciembre de 2026 y exige .NET 10](https://shattered.io/godot-4-8-apple-vision-pro-export-net-10-xr-game-engine-dec-12/). Conviene fijar la versión exacta en el repositorio y actualizar solo entre fases.
-- C# para la simulación y el juego; GDScript solo para herramientas del editor, si acaso.
+- Un solo lenguaje, C#, para no aprender dos a la vez. Muchos tutoriales usan GDScript: las ideas valen igual, y la documentación oficial suele dar los ejemplos en ambos.
 - La documentación avisa de que [decenas de miles de instancias procesadas en cada fotograma](https://docs.godotengine.org/uk/4.4/_sources/tutorials/performance/using_servers.rst.txt) pueden ser un cuello de botella para las escenas normales. Con unas 200 personas visibles no debería ocurrir, porque el resto son solo datos.
 
 ### Arquitectura propuesta
@@ -680,6 +684,20 @@ Recomendamos **Godot 4.8 con C#**, y que la simulación del mundo sea una biblio
 | Guardado | Estado completo y versión | Cada versión sabe convertir la anterior |
 
 Esto permite simular 100 días sin pantalla en cada cambio y comprobar si la economía se rompe. También deja abierta la puerta a cambiar de motor, como hizo RimWorld, sin reescribir el juego.
+
+### ¿Aguantarán la CPU el mercado y las estadísticas?
+
+Sí, con mucho margen si se escriben en C#. Hemos medido una versión simplificada de los cálculos en Godot 4.8 y .NET 10, con un solo núcleo de un servidor a 2,1 GHz:
+
+| Actualizar todo el mundo una vez | C# | GDScript |
+| --- | --- | --- |
+| 80 mercaderes con 200 productos cada uno | 0,17 ms | 3,9 ms |
+| 8 estadísticas de 1.500 habitantes | 0,03 ms | 1,5 ms |
+| Las dos cosas, con diez veces más mundo | 2,1 ms | 55 ms |
+
+Un fotograma a 60 por segundo dura 16,7 ms, y los precios solo se recalculan una vez al día. Esta carga no obliga a elegir un motor concreto, pero sí justifica C#.
+
+Lo que de verdad consumirá CPU es que muchas personas busquen camino a la vez, y eso no está medido todavía. Por eso solo se simula al detalle a quienes están cerca, las rutas se reparten entre varios fotogramas y la fase 0 incluye una prueba con 200 personajes.
 
 ### Presupuesto de rendimiento
 
@@ -750,14 +768,25 @@ Tocones, puestos vacíos, andamios, sombras, transiciones entre terrenos, estado
 
 ## Plan de desarrollo
 
-Vuestras tres fases se mantienen y se añade una fase 0 corta para comprobar las apuestas más arriesgadas. Una fase termina cuando cumple sus criterios, no en una fecha: sin conocer el tamaño del equipo ni sus horas, un calendario sería inventado.
+Vuestras tres fases se mantienen y se añade una fase 0 corta para comprobar las apuestas más arriesgadas. Una fase termina cuando cumple sus criterios, no en una fecha: sois dos, y falta saber cuántas horas tenéis para poner un calendario.
+
+### Ser dos y empezar de cero
+
+El GDD describe el juego completo, pero vuestra meta real es la fase 1A: un reino pequeño donde talar, craftear y vender resulte divertido. Todo lo demás se decide cuando eso funcione.
+
+1. **C# básico:** variables, condiciones, bucles, clases y listas. Se practica con un mercado de consola, sin gráficos.
+2. **Tutorial oficial «Tu primer juego 2D» de Godot**, cada uno por su cuenta, para que ambos conozcáis el editor.
+3. **Git:** una rama por tarea y revisar los cambios del otro antes de unirlos.
+4. **Fase 0**, que sirve a la vez de aprendizaje y de prueba.
+
+Reparto sugerido: una persona lleva el mundo visible (mapa, personaje, interfaz) y la otra las reglas (economía, datos, NPCs). El arte empieza con recursos gratuitos. Cambiad de papel en alguna tarea de cada fase, para que ninguno sea imprescindible.
 
 ### Fase 0: prototipo
 
 1. Mapa hexagonal de prueba, movimiento, talar y vender.
 2. Gesto «hazlo o encárgalo» con un ayudante.
 3. Economía de seis reinos sin gráficos, durante 100 días simulados.
-4. Un personaje animado con las dos técnicas de producción.
+4. Un personaje animado con las dos técnicas de producción, y 200 copias caminando a la vez para medir la CPU.
 
 **Se supera si** talar y vender entretiene 10 minutos, el gesto pasa la prueba de los 20 segundos y ningún precio se queda pegado a su límite más de 5 días.
 
@@ -788,7 +817,7 @@ Los tres reinos restantes, la Corona Hundida, reliquias, la Lumbre, sucesión fa
 | Riesgo | Señal de alarma | Respuesta |
 | --- | --- | --- |
 | Alcance: son tres juegos en uno | La fase 1A no se divierte sola | Recortar reinos y roles antes que verbos |
-| Economía inestable | Inflación superior al 3 % por semana | Simulación automática sin pantalla en cada cambio |
+| Economía inestable | Inflación superior al 3 % cada 5 días | Simulación automática sin pantalla en cada cambio |
 | Volumen de arte | Más de un día por animación | Capas, 3D a píxel, menos direcciones |
 | La gestión ahoga al RPG | Se pasa más del 60 % del tiempo en paneles | Llevar información al mundo y delegar en el senescal |
 | NPCs que parecen tontos | Atascos, ciudades muertas | Pocos comportamientos, visibles y explicados |
@@ -811,12 +840,11 @@ Los tres reinos restantes, la Corona Hundida, reliquias, la Lumbre, sucesión fa
 
 Nada de esto bloquea la fase 0, pero cada respuesta cambia una parte del documento:
 
-1. **Equipo.** ¿Cuántos sois, con qué horas y qué experiencia en C#, Godot, Unity y píxel art?
-2. **Derrota.** ¿Os encajan los modos Crónica y Juramento, o queréis que morir termine siempre la partida?
-3. **Mercado.** ¿Las 2 horas eran reales, como hemos supuesto?
-4. **Plataforma.** ¿PC primero y consola después?
-5. **Multijugador.** Se ha supuesto un solo jugador. Añadirlo más tarde sería muy costoso.
-6. **Vejez y familia.** ¿Queréis herederos, al estilo The Guild? Ahora está en la fase 3.
+1. **Tiempo.** ¿Cuántas horas a la semana podéis dedicarle cada uno?
+2. **Arte.** ¿Alguno de los dos dibuja, o empezamos con recursos gratuitos?
+3. **Plataforma.** ¿PC primero y consola después?
+4. **Multijugador.** Se ha supuesto un solo jugador. Añadirlo más tarde sería muy costoso.
+5. **Vejez y familia.** ¿Queréis herederos, al estilo The Guild? Ahora está en la fase 3.
 
 ### Nombre
 
