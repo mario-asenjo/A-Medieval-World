@@ -5,3 +5,4 @@ RPG sandbox de gestión medieval en 2D: empiezas como campesino y puedes acabar 
 El proyecto está en fase de diseño. Todavía no hay código.
 
 - [Documento de diseño (GDD v0.1)](docs/GDD.md)
+- [Assets públicos para el primer reino](docs/ASSETS_PUBLICOS.md)

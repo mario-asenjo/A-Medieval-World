@@ -1,0 +1,66 @@
+categoria,pieza,estado,fuentes,que_hay_que_hacer
+Terreno,"Pradera, 3 variantes",sirve con retoques,kaykit-hex,Convertir; suavizar la línea entre hexágonos y crear 2 variantes: solo trae una
+Terreno,"Agua, ríos y costa",sirve con retoques,kaykit-hex,"Convertir 12 formas de río, 2 cruces y 5 costas; la animación del agua hay que crearla"
+Terreno,Caminos,sirve con retoques,kaykit-hex,Convertir 13 formas; falta la versión empedrada
+Terreno,Laderas y acantilados de 16 px,sirve con retoques,kaykit-hex,Reducir la altura al 66 % para que un nivel mida 16 px; pintar cara de roca
+Terreno,"Suelo de bosque, roca, arena y marisma",hay que crearla,,Partir de la pieza de pradera y cambiar textura
+Terreno,Transiciones entre superficies,hay que crearla,,No hay ninguna con esta medida
+Vegetación,"Árboles, tocón y tamaños",sirve con retoques,kaykit-hex;kaykit-forest,"Dos especies con tocón en el primero; la tercera y los brotes, del segundo"
+Vegetación,Arbustos y hierba,sirve con retoques,kaykit-forest,Convertir
+Vegetación,Flores y plantas silvestres,sirve con retoques,quaternius-nature,Convertir; confirmar qué incluye la parte gratis
+Vegetación,Trigo y cultivos en 4 estados,sirve con retoques,quaternius-crops;kaykit-hex,El primero trae 5 fases por cultivo; el campo maduro está en el segundo
+Vegetación,Bayas y setas recolectables,hay que crearla,,Ninguna página consultada las confirma
+Recursos,Roca y piedra,sirve con retoques,kaykit-hex,Convertir 5 rocas; falta el estado agotado
+Recursos,"Vetas de hierro y carbón, llena y agotada",hay que crearla,,Añadir mineral a las rocas ya convertidas
+Edificios,"Leñera, mina, herrería, mercado y taberna",sirve con retoques,kaykit-hex,Convertir; vienen en 4 colores. Un solo nivel de los 3 previstos
+Edificios,Casas (2) y pozo,sirve con retoques,kaykit-hex,Convertir a 72-96 px de alto
+Edificios,"Huerto, molino y molino de agua",sirve con retoques,kaykit-hex,Convertir
+Edificios,"Carbonera, horno de pan y tienda",hay que crearla,,Combinar piezas de los edificios ya convertidos
+Edificios,Hoguera,hay que crearla,,El fuego se toma de reactorcore-fx
+Edificios,"Empalizada, vallas y tienda de campaña",sirve con retoques,kaykit-hex,Convertir
+Edificios,"Solar, andamio y tres fases de obra",sirve con retoques,kaykit-hex,Convertir
+Capital,"Castillo, murallas, puertas, torres e iglesia",sirve con retoques,kaykit-hex,Convertir. El castillo es de cuento: agrandar y simplificar para la escala severa del GDD
+Capital,Acueducto y granero colosales de Valdorna,hay que crearla,,Son la silueta propia del reino; no hay equivalente
+Ruinas,Cinco piezas,hay que crearla,,Solo hay un edificio destruido en kaykit-hex
+Interiores,"Casa, taberna, tienda y taller",sirve con retoques,kaykit-furniture;kaykit-restaurant;quaternius-props;quaternius-village,Muebles y paredes; descartar los objetos modernos
+Personaje,Cuerpo del jugador en 5 direcciones,sirve con retoques,kaykit-adventurers,Convertir; cambiar la ropa de aventurero
+Personaje,Ropa de campesino,sirve con retoques,quaternius-outfits,Otro esqueleto y otras proporciones: elegir una sola familia para todos los personajes
+Personaje,"Reposo, andar y recoger",sirve con retoques,kaykit-adventurers,Ya incluidas; andar y reposo probados
+Personaje,"Talar, picar, cavar, martillear, serrar y pescar",sirve con retoques,kaykit-anim,Convertir; comprobar que encaja con el esqueleto del personaje
+Personaje,Leer el libro o abrir menú,hay que crearla,,Adaptar una animación de uso de objeto
+Personaje,"Hacha, pico, martillo y farol",sirve con retoques,kaykit-tools;kaykit-adventurers,Convertir como capa aparte
+NPCs,12 bases combinables,sirve con retoques,kaykit-adventurers;quaternius-outfits;quaternius-base,"Cinco cuerpos en el primero; el resto, combinando ropa, pelo y color"
+NPCs,Niños y ancianos,hay que crearla,,Ajustar proporciones y pelo sobre las bases
+Retratos,"Mercader, posadero, aldeano, anciano, niño y guardia",sirve con retoques,idothedrawing,Pasar a la paleta del juego; provisional. Alternativa: retratos sacados de los modelos
+Fauna,"Vaca, oveja, cerdo y caballo",sirve con retoques,quaternius-farm,Convertir
+Fauna,Gallina,sirve con retoques,vertexcat-farm,Convertir; comprobar la animación
+Fauna,Conejo,sirve con retoques,cdmir-rabbit,"Convertir; igualar el estilo, es más realista"
+Fauna,Ciervo,sirve con retoques,quaternius-animals,La página habla de 12 animales sin nombrarlos: confirmar al descargar
+Fauna,Pájaros,hay que crearla,,Pocos píxeles: más rápido dibujarlos
+Transporte,Carretilla,sirve con retoques,kaykit-hex,Convertir
+Objetos,"Barriles, cajas, sacos, cubos, tablones y piedra",sirve con retoques,kaykit-hex,Convertir
+Iconos,"Materiales, comida y objetos básicos",sirve,idylwild-icons,Ya son píxel a 32×32
+Iconos,Herramientas,sirve,antum-tools,"32×32; varios autores, revisar coherencia"
+Iconos,"Lingotes, minerales, textiles y monedas",sirve con retoques,kaykit-resource,Convertir a 32×32
+Iconos,Comida que falte,sirve con retoques,quaternius-food,Convertir a 32×32
+Iconos,"Símbolos de rol, estado y mapa",sirve con retoques,game-icons,Reducir y retocar: son vectores de un color
+Interfaz,Marcos y paneles,sirve con retoques,kenney-borders,Colorear en madera y pergamino
+Interfaz,"Botones, barras y casillas",sirve con retoques,kenney-pixel-ui,Pasar a la paleta del juego
+Interfaz,Cursores,sirve,kenney-cursor,"16×16, ampliar por números enteros"
+Interfaz,Tipografía de texto y títulos,sirve,jersey10;pixelify,"Tienen tildes, ñ, ¿, ¡, comillas y euro"
+Interfaz,"Rueda de órdenes, libro de mercado y mapa",hay que crearla,,Son propios de este juego
+Efectos,Fuego y humo,sirve,reactorcore-fx,Ya son píxel y animados
+Efectos,"Astillas, chispas, polvo, lluvia, nieve y niebla",hay que crearla,,Mejor con partículas de Godot
+Estandartes,Seis formas de escudo,hay que crearla,,Símbolos disponibles en game-icons
+Música,Viaje por Valdorna,sirve,rm-exploration,Comprobar el bucle al oírla
+Música,Aldea y taberna,sirve,rm-inn,Trae versión en bucle
+Música,Noche,hay que crearla,,Buscar o encargar: Fable no hace música
+Sonido,Pasos por superficie,sirve,congus-steps;kenney-rpg-audio,"Hierba, grava, madera, agua y piedra"
+Sonido,Talar y caída del árbol,sirve,yuralria-wood,Descartar las motosierras
+Sonido,Picar piedra,sirve con retoques,conway-pick,Un solo golpe: hacer variaciones de tono
+Sonido,Yunque,sirve con retoques,bsb-anvil,Cortar golpes sueltos
+Sonido,Interfaz y monedas,sirve,kenney-interface;kenney-rpg-audio,
+Sonido,Oveja y gallinas,sirve,bsb-sheep;bsb-hens,"BigSoundBank también lista vaca, caballo y gallo"
+Sonido,Ambiente de campo y río,sirve,thimras-park,
+Sonido,Ambiente de mercado,sirve con retoques,bsb-market,Grabado en Francia hoy: revisar que no se oigan coches ni frases claras
+Textos,"Diálogos, rumores y misiones",hay que crearla,,Se escriben en el proyecto; Fable no los dibuja
