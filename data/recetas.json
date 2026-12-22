@@ -1,0 +1,960 @@
+[
+  {
+    "id": "antorcha",
+    "produce": "antorcha",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 1,
+      "resina": 1
+    },
+    "estacion": "mano",
+    "segundos": 2,
+    "estadistica": "artesania",
+    "nivel_minimo": 0,
+    "puntos": 2,
+    "fase": 1
+  },
+  {
+    "id": "hacha_piedra",
+    "produce": "hacha_piedra",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 2,
+      "piedra": 3
+    },
+    "estacion": "mano",
+    "segundos": 4,
+    "estadistica": "artesania",
+    "nivel_minimo": 0,
+    "puntos": 5,
+    "fase": 1
+  },
+  {
+    "id": "pico_piedra",
+    "produce": "pico_piedra",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 2,
+      "piedra": 3
+    },
+    "estacion": "mano",
+    "segundos": 4,
+    "estadistica": "artesania",
+    "nivel_minimo": 0,
+    "puntos": 5,
+    "fase": 1
+  },
+  {
+    "id": "hilo",
+    "produce": "hilo",
+    "cantidad": 1,
+    "ingredientes": {
+      "fibra": 2
+    },
+    "estacion": "mano",
+    "segundos": 2,
+    "estadistica": "artesania",
+    "nivel_minimo": 0,
+    "puntos": 2,
+    "fase": 1
+  },
+  {
+    "id": "trampa_lazo",
+    "produce": "trampa_lazo",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 1,
+      "fibra": 2
+    },
+    "estacion": "mano",
+    "segundos": 3,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 5,
+    "puntos": 4,
+    "fase": 1
+  },
+  {
+    "id": "carbon",
+    "produce": "carbon",
+    "cantidad": 5,
+    "ingredientes": {
+      "madera": 6
+    },
+    "estacion": "hoguera",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 0,
+    "puntos": 4,
+    "fase": 1
+  },
+  {
+    "id": "carne_asada",
+    "produce": "carne_asada",
+    "cantidad": 1,
+    "ingredientes": {
+      "carne": 1
+    },
+    "estacion": "hoguera",
+    "segundos": 4,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 0,
+    "puntos": 2,
+    "fase": 1
+  },
+  {
+    "id": "pescado_asado",
+    "produce": "pescado_asado",
+    "cantidad": 1,
+    "ingredientes": {
+      "pescado": 1
+    },
+    "estacion": "hoguera",
+    "segundos": 4,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 0,
+    "puntos": 2,
+    "fase": 1
+  },
+  {
+    "id": "guiso",
+    "produce": "guiso",
+    "cantidad": 1,
+    "ingredientes": {
+      "carne": 1,
+      "setas": 1,
+      "trigo": 1,
+      "agua": 1
+    },
+    "estacion": "hoguera",
+    "segundos": 8,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 10,
+    "puntos": 5,
+    "fase": 1
+  },
+  {
+    "id": "tablon",
+    "produce": "tablon",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 2
+    },
+    "estacion": "banco",
+    "segundos": 2,
+    "estadistica": "artesania",
+    "nivel_minimo": 5,
+    "puntos": 2,
+    "fase": 1
+  },
+  {
+    "id": "ladrillo",
+    "produce": "ladrillo",
+    "cantidad": 2,
+    "ingredientes": {
+      "arcilla": 2,
+      "madera": 1
+    },
+    "estacion": "hoguera",
+    "segundos": 6,
+    "estadistica": "artesania",
+    "nivel_minimo": 5,
+    "puntos": 3,
+    "fase": 1
+  },
+  {
+    "id": "tela",
+    "produce": "tela",
+    "cantidad": 1,
+    "ingredientes": {
+      "lana": 2
+    },
+    "estacion": "telar",
+    "segundos": 6,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 5,
+    "fase": 1
+  },
+  {
+    "id": "vela",
+    "produce": "vela",
+    "cantidad": 1,
+    "ingredientes": {
+      "cera": 2
+    },
+    "estacion": "banco",
+    "segundos": 3,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 3,
+    "fase": 1
+  },
+  {
+    "id": "cubo",
+    "produce": "cubo",
+    "cantidad": 1,
+    "ingredientes": {
+      "tablon": 2,
+      "clavos": 2
+    },
+    "estacion": "banco",
+    "segundos": 5,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 5,
+    "fase": 1
+  },
+  {
+    "id": "cana_pescar",
+    "produce": "cana_pescar",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 2,
+      "hilo": 2
+    },
+    "estacion": "mano",
+    "segundos": 4,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 5,
+    "puntos": 5,
+    "fase": 2
+  },
+  {
+    "id": "pan",
+    "produce": "pan",
+    "cantidad": 1,
+    "ingredientes": {
+      "trigo": 1
+    },
+    "estacion": "horno",
+    "segundos": 3,
+    "estadistica": "artesania",
+    "nivel_minimo": 0,
+    "puntos": 2,
+    "fase": 1
+  },
+  {
+    "id": "cerveza",
+    "produce": "cerveza",
+    "cantidad": 1,
+    "ingredientes": {
+      "trigo": 2,
+      "agua": 1
+    },
+    "estacion": "horno",
+    "segundos": 6,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 3,
+    "fase": 1
+  },
+  {
+    "id": "queso",
+    "produce": "queso",
+    "cantidad": 1,
+    "ingredientes": {
+      "leche": 2
+    },
+    "estacion": "banco",
+    "segundos": 6,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 3,
+    "fase": 1
+  },
+  {
+    "id": "lingote_hierro",
+    "produce": "lingote_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "mineral_hierro": 2,
+      "carbon": 1
+    },
+    "estacion": "fragua",
+    "segundos": 8,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 8,
+    "fase": 1
+  },
+  {
+    "id": "clavos",
+    "produce": "clavos",
+    "cantidad": 10,
+    "ingredientes": {
+      "lingote_hierro": 1
+    },
+    "estacion": "fragua",
+    "segundos": 5,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 5,
+    "fase": 1
+  },
+  {
+    "id": "hacha_hierro",
+    "produce": "hacha_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 2,
+      "madera": 2
+    },
+    "estacion": "fragua",
+    "segundos": 12,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 20,
+    "fase": 1
+  },
+  {
+    "id": "pico_hierro",
+    "produce": "pico_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 2,
+      "madera": 2
+    },
+    "estacion": "fragua",
+    "segundos": 12,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 20,
+    "fase": 1
+  },
+  {
+    "id": "hoz_hierro",
+    "produce": "hoz_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 1,
+      "madera": 2
+    },
+    "estacion": "fragua",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 15,
+    "puntos": 14,
+    "fase": 1
+  },
+  {
+    "id": "azada_hierro",
+    "produce": "azada_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 1,
+      "madera": 2
+    },
+    "estacion": "fragua",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 15,
+    "puntos": 14,
+    "fase": 1
+  },
+  {
+    "id": "cuchillo_monte",
+    "produce": "cuchillo_monte",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 1,
+      "madera": 2
+    },
+    "estacion": "fragua",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 15,
+    "puntos": 14,
+    "fase": 1
+  },
+  {
+    "id": "martillo_herrero",
+    "produce": "martillo_herrero",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 2,
+      "madera": 1
+    },
+    "estacion": "fragua",
+    "segundos": 12,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 18,
+    "fase": 1
+  },
+  {
+    "id": "ropa_trabajo",
+    "produce": "ropa_trabajo",
+    "cantidad": 1,
+    "ingredientes": {
+      "tela": 2,
+      "hilo": 1
+    },
+    "estacion": "telar",
+    "segundos": 12,
+    "estadistica": "artesania",
+    "nivel_minimo": 15,
+    "puntos": 14,
+    "fase": 1
+  },
+  {
+    "id": "mochila_cuero",
+    "produce": "mochila_cuero",
+    "cantidad": 1,
+    "ingredientes": {
+      "cuero": 8,
+      "hilo": 2
+    },
+    "estacion": "banco",
+    "segundos": 15,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 20,
+    "fase": 1
+  },
+  {
+    "id": "lingote_acero",
+    "produce": "lingote_acero",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 2,
+      "carbon": 2
+    },
+    "estacion": "fragua",
+    "segundos": 14,
+    "estadistica": "artesania",
+    "nivel_minimo": 45,
+    "puntos": 20,
+    "fase": 2
+  },
+  {
+    "id": "hacha_acero",
+    "produce": "hacha_acero",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_acero": 2,
+      "madera_noble": 2
+    },
+    "estacion": "fragua",
+    "segundos": 18,
+    "estadistica": "artesania",
+    "nivel_minimo": 50,
+    "puntos": 40,
+    "fase": 2
+  },
+  {
+    "id": "pico_acero",
+    "produce": "pico_acero",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_acero": 2,
+      "madera_noble": 2
+    },
+    "estacion": "fragua",
+    "segundos": 18,
+    "estadistica": "artesania",
+    "nivel_minimo": 50,
+    "puntos": 40,
+    "fase": 2
+  },
+  {
+    "id": "farol",
+    "produce": "farol",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 1,
+      "vidrio": 1
+    },
+    "estacion": "banco",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 30,
+    "puntos": 16,
+    "fase": 2
+  },
+  {
+    "id": "catalejo",
+    "produce": "catalejo",
+    "cantidad": 1,
+    "ingredientes": {
+      "vidrio": 2,
+      "lingote_hierro": 1,
+      "cuero": 1
+    },
+    "estacion": "banco",
+    "segundos": 15,
+    "estadistica": "artesania",
+    "nivel_minimo": 40,
+    "puntos": 25,
+    "fase": 2
+  },
+  {
+    "id": "mortero",
+    "produce": "mortero",
+    "cantidad": 1,
+    "ingredientes": {
+      "piedra": 6,
+      "lingote_hierro": 1
+    },
+    "estacion": "banco",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 12,
+    "fase": 2
+  },
+  {
+    "id": "incensario",
+    "produce": "incensario",
+    "cantidad": 1,
+    "ingredientes": {
+      "plata": 1,
+      "lingote_hierro": 1,
+      "incienso": 1
+    },
+    "estacion": "fragua",
+    "segundos": 15,
+    "estadistica": "artesania",
+    "nivel_minimo": 40,
+    "puntos": 25,
+    "fase": 2
+  },
+  {
+    "id": "espada_hierro",
+    "produce": "espada_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 3,
+      "cuero": 1,
+      "madera": 1
+    },
+    "estacion": "fragua",
+    "segundos": 16,
+    "estadistica": "artesania",
+    "nivel_minimo": 30,
+    "puntos": 30,
+    "fase": 2
+  },
+  {
+    "id": "lanza_hierro",
+    "produce": "lanza_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 1,
+      "madera": 4,
+      "cuero": 1
+    },
+    "estacion": "fragua",
+    "segundos": 12,
+    "estadistica": "artesania",
+    "nivel_minimo": 25,
+    "puntos": 22,
+    "fase": 2
+  },
+  {
+    "id": "hacha_guerra",
+    "produce": "hacha_guerra",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 3,
+      "madera": 3
+    },
+    "estacion": "fragua",
+    "segundos": 16,
+    "estadistica": "artesania",
+    "nivel_minimo": 30,
+    "puntos": 30,
+    "fase": 2
+  },
+  {
+    "id": "maza_hierro",
+    "produce": "maza_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 3,
+      "madera": 2
+    },
+    "estacion": "fragua",
+    "segundos": 14,
+    "estadistica": "artesania",
+    "nivel_minimo": 28,
+    "puntos": 28,
+    "fase": 2
+  },
+  {
+    "id": "arco",
+    "produce": "arco",
+    "cantidad": 1,
+    "ingredientes": {
+      "madera": 6,
+      "hilo": 3
+    },
+    "estacion": "banco",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 18,
+    "fase": 2
+  },
+  {
+    "id": "ballesta",
+    "produce": "ballesta",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 2,
+      "madera_noble": 2,
+      "hilo": 2
+    },
+    "estacion": "banco",
+    "segundos": 18,
+    "estadistica": "artesania",
+    "nivel_minimo": 45,
+    "puntos": 34,
+    "fase": 2
+  },
+  {
+    "id": "escudo_madera",
+    "produce": "escudo_madera",
+    "cantidad": 1,
+    "ingredientes": {
+      "tablon": 4,
+      "clavos": 3
+    },
+    "estacion": "banco",
+    "segundos": 10,
+    "estadistica": "artesania",
+    "nivel_minimo": 20,
+    "puntos": 16,
+    "fase": 2
+  },
+  {
+    "id": "escudo_hierro",
+    "produce": "escudo_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 3,
+      "tablon": 2,
+      "cuero": 1
+    },
+    "estacion": "fragua",
+    "segundos": 16,
+    "estadistica": "artesania",
+    "nivel_minimo": 35,
+    "puntos": 30,
+    "fase": 2
+  },
+  {
+    "id": "espada_acero",
+    "produce": "espada_acero",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_acero": 3,
+      "cuero": 1
+    },
+    "estacion": "fragua",
+    "segundos": 22,
+    "estadistica": "artesania",
+    "nivel_minimo": 60,
+    "puntos": 55,
+    "fase": 2
+  },
+  {
+    "id": "flecha",
+    "produce": "flecha",
+    "cantidad": 10,
+    "ingredientes": {
+      "madera": 2,
+      "piedra": 2,
+      "fibra": 2
+    },
+    "estacion": "mano",
+    "segundos": 5,
+    "estadistica": "artesania",
+    "nivel_minimo": 10,
+    "puntos": 4,
+    "fase": 2
+  },
+  {
+    "id": "virote",
+    "produce": "virote",
+    "cantidad": 10,
+    "ingredientes": {
+      "madera": 2,
+      "lingote_hierro": 1
+    },
+    "estacion": "banco",
+    "segundos": 6,
+    "estadistica": "artesania",
+    "nivel_minimo": 30,
+    "puntos": 6,
+    "fase": 2
+  },
+  {
+    "id": "peto_cuero",
+    "produce": "peto_cuero",
+    "cantidad": 1,
+    "ingredientes": {
+      "cuero": 6,
+      "hilo": 2
+    },
+    "estacion": "banco",
+    "segundos": 15,
+    "estadistica": "artesania",
+    "nivel_minimo": 25,
+    "puntos": 22,
+    "fase": 2
+  },
+  {
+    "id": "cota_malla",
+    "produce": "cota_malla",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 8,
+      "cuero": 3,
+      "hilo": 2
+    },
+    "estacion": "fragua",
+    "segundos": 30,
+    "estadistica": "artesania",
+    "nivel_minimo": 45,
+    "puntos": 60,
+    "fase": 2
+  },
+  {
+    "id": "armadura_placas",
+    "produce": "armadura_placas",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_acero": 8,
+      "cuero": 4,
+      "tela": 2
+    },
+    "estacion": "fragua",
+    "segundos": 45,
+    "estadistica": "artesania",
+    "nivel_minimo": 70,
+    "puntos": 110,
+    "fase": 2
+  },
+  {
+    "id": "armadura_regia",
+    "produce": "armadura_regia",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_acero": 8,
+      "plata": 6,
+      "pieles": 2,
+      "tela": 3
+    },
+    "estacion": "fragua",
+    "segundos": 60,
+    "estadistica": "artesania",
+    "nivel_minimo": 90,
+    "puntos": 180,
+    "fase": 3
+  },
+  {
+    "id": "cepo_hierro",
+    "produce": "cepo_hierro",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_hierro": 1,
+      "clavos": 2
+    },
+    "estacion": "fragua",
+    "segundos": 8,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 30,
+    "puntos": 12,
+    "fase": 2
+  },
+  {
+    "id": "remedio",
+    "produce": "remedio",
+    "cantidad": 1,
+    "ingredientes": {
+      "hierbas": 3,
+      "agua": 1
+    },
+    "estacion": "botica",
+    "segundos": 5,
+    "estadistica": "fe",
+    "nivel_minimo": 5,
+    "puntos": 8,
+    "fase": 2
+  },
+  {
+    "id": "unguento",
+    "produce": "unguento",
+    "cantidad": 1,
+    "ingredientes": {
+      "hierbas": 2,
+      "musgo_pena": 1,
+      "cera": 2
+    },
+    "estacion": "botica",
+    "segundos": 8,
+    "estadistica": "fe",
+    "nivel_minimo": 25,
+    "puntos": 14,
+    "fase": 2
+  },
+  {
+    "id": "antidoto",
+    "produce": "antidoto",
+    "cantidad": 1,
+    "ingredientes": {
+      "hierbas": 2,
+      "helecho_sombra": 1,
+      "agua": 1
+    },
+    "estacion": "botica",
+    "segundos": 8,
+    "estadistica": "fe",
+    "nivel_minimo": 25,
+    "puntos": 14,
+    "fase": 2
+  },
+  {
+    "id": "tonico",
+    "produce": "tonico",
+    "cantidad": 1,
+    "ingredientes": {
+      "hierbas": 1,
+      "alga_costa": 1,
+      "miel": 1
+    },
+    "estacion": "botica",
+    "segundos": 8,
+    "estadistica": "fe",
+    "nivel_minimo": 30,
+    "puntos": 14,
+    "fase": 2
+  },
+  {
+    "id": "infusion_calor",
+    "produce": "infusion_calor",
+    "cantidad": 1,
+    "ingredientes": {
+      "liquen_hielo": 1,
+      "flor_canon": 1,
+      "miel": 1
+    },
+    "estacion": "botica",
+    "segundos": 8,
+    "estadistica": "fe",
+    "nivel_minimo": 40,
+    "puntos": 16,
+    "fase": 3
+  },
+  {
+    "id": "incienso",
+    "produce": "incienso",
+    "cantidad": 2,
+    "ingredientes": {
+      "resina_noble": 1,
+      "hierbas": 1
+    },
+    "estacion": "altar",
+    "segundos": 6,
+    "estadistica": "fe",
+    "nivel_minimo": 15,
+    "puntos": 8,
+    "fase": 2
+  },
+  {
+    "id": "amuleto_lumbre",
+    "produce": "amuleto_lumbre",
+    "cantidad": 1,
+    "ingredientes": {
+      "plata": 1,
+      "cera": 1,
+      "hilo": 1
+    },
+    "estacion": "altar",
+    "segundos": 15,
+    "estadistica": "fe",
+    "nivel_minimo": 30,
+    "puntos": 20,
+    "fase": 2
+  },
+  {
+    "id": "empanada",
+    "produce": "empanada",
+    "cantidad": 1,
+    "ingredientes": {
+      "pan": 1,
+      "carne": 1,
+      "huevos": 1
+    },
+    "estacion": "horno",
+    "segundos": 6,
+    "estadistica": "supervivencia",
+    "nivel_minimo": 20,
+    "puntos": 6,
+    "fase": 2
+  },
+  {
+    "id": "mochila_viaje",
+    "produce": "mochila_viaje",
+    "cantidad": 1,
+    "ingredientes": {
+      "cuero": 12,
+      "tela": 3,
+      "hilo": 4
+    },
+    "estacion": "banco",
+    "segundos": 25,
+    "estadistica": "artesania",
+    "nivel_minimo": 45,
+    "puntos": 40,
+    "fase": 2
+  },
+  {
+    "id": "silla_montar",
+    "produce": "silla_montar",
+    "cantidad": 1,
+    "ingredientes": {
+      "cuero": 8,
+      "lingote_hierro": 1,
+      "tela": 1
+    },
+    "estacion": "banco",
+    "segundos": 20,
+    "estadistica": "artesania",
+    "nivel_minimo": 35,
+    "puntos": 30,
+    "fase": 2
+  },
+  {
+    "id": "estandarte",
+    "produce": "estandarte",
+    "cantidad": 1,
+    "ingredientes": {
+      "tela": 2,
+      "tintes": 1,
+      "madera": 2
+    },
+    "estacion": "telar",
+    "segundos": 12,
+    "estadistica": "artesania",
+    "nivel_minimo": 25,
+    "puntos": 16,
+    "fase": 2
+  },
+  {
+    "id": "cincel_reliquias",
+    "produce": "cincel_reliquias",
+    "cantidad": 1,
+    "ingredientes": {
+      "lingote_acero": 1,
+      "plata": 1,
+      "madera_noble": 1
+    },
+    "estacion": "fragua",
+    "segundos": 18,
+    "estadistica": "artesania",
+    "nivel_minimo": 55,
+    "puntos": 40,
+    "fase": 3
+  }
+]

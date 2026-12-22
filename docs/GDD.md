@@ -141,6 +141,8 @@ Un día de juego dura 24 minutos reales, así que cada minuto real es una hora d
 
 Hay 12 roles, tres por grupo, y son distintos del rango. El **rol** es tu oficio y dice qué haces bien; el **rango** es tu posición social y dice qué te está permitido. Un rey puede ser herrero, y eso cambia cómo reina.
 
+Esta sección es el resumen. Los números exactos de cada rol están en las [fichas de roles](roles.md): requisitos, valores por grado, tiempos de espera, costes, salarios, puestos, objetos y animaciones.
+
 ### Reglas comunes
 
 - Empiezas como campesino, sin oficio. Eliges el primero al llegar a vecino.
@@ -148,6 +150,12 @@ Hay 12 roles, tres por grupo, y son distintos del rango. El **rol** es tu oficio
 - Cambiar de rol cuesta 200 monedas y un día en el gremio. Las estadísticas se conservan.
 - Cualquiera puede hacer cualquier tarea básica. El rol mejora; nunca bloquea.
 - Los NPCs usan los mismos roles, así que contratar es elegir de la misma lista.
+
+### Grados
+
+Cada rol tiene cinco grados: aprendiz, oficial, maestro, gran maestro y leyenda. No hay una experiencia aparte: el grado sube cuando la estadística principal del rol llega a 25, 50, 75 y 100. Las ventajas de las tablas siguientes son las de aprendiz.
+
+Rey es un cargo: se suma a tus roles y no ocupa hueco.
 
 ### Económicos: crean y mueven riqueza
 
@@ -565,6 +573,7 @@ Todas las teclas se pueden cambiar. El juego entero debe poder jugarse con mando
 | Usar herramienta o atacar | Clic izquierdo | RT |
 | Bloquear o apuntar | Clic derecho | LT |
 | Esquivar | Espacio | B |
+| Habilidad de rol | F | RB, fuera del catalejo |
 | Toques de cuerno | Mantener Q | Mantener LB |
 | Objeto rápido | 1 a 8 o rueda del ratón | Cruceta izquierda y derecha |
 | Zoom | Ctrl + rueda | Palanca derecha arriba y abajo |
@@ -711,52 +720,42 @@ El mayor coste del proyecto es el personaje con todas sus armaduras y armas, as�
 
 El personaje se compone en capas que comparten la misma animación: cuerpo, armadura y arma o herramienta. Se dibujan 5 direcciones y las otras 3 se obtienen con espejo.
 
-| Animación | Fotogramas | Fase |
+| Fase | Animaciones | Fotogramas por dirección |
 | --- | --- | --- |
-| Reposo | 4 | 1 |
-| Andar | 8 | 1 |
-| Talar | 6 | 1 |
-| Picar | 6 | 1 |
-| Recoger | 4 | 1 |
-| Abrir menú o leer el libro | 2 | 1 |
-| Atacar | 6 | 2 |
-| Bloquear | 2 | 2 |
-| Esquivar | 5 | 2 |
-| Recibir daño | 2 | 2 |
-| Caer | 6 | 2 |
+| 1 | Reposo, andar, talar, picar, recoger, leer, trabajar, cultivar, forjar, hablar, colocar, tocar el cuerno, señalar | 59 |
+| 2 | Atacar, disparar, bloquear, pescar, esquivar, recibir daño, caer, gritar, cabalgar, cargar, bendecir, curar | 51 |
+| 3 | Eco de las ruinas | 6 |
 
-Son 51 fotogramas por dirección y 255 por capa. Con 1 cuerpo, 5 armaduras y 8 armas o herramientas salen 3.570 fotogramas. La fase 1, con cuerpo y una ropa, solo necesita 300.
+Son 116 fotogramas por dirección y 580 imágenes por capa completa. Con cuerpo, ropas, armaduras, armas y herramientas, el personaje suma 5.886 imágenes en todo el juego. Al incluir a los NPCs, son unas 11.200 de las 14.000 totales.
 
 **Recomendación:** modelos 3D muy simples en Blender, renderizados a píxel con paleta fija y retocados a mano. Cambiar una animación se propaga a todas las armaduras. Hay que probarlo en la fase 0 y comparar con dibujo directo.
 
 ### Lista completa
 
-Las cantidades son mínimas y se refieren a piezas distintas, no a fotogramas.
+El [catálogo de assets](assets.md) tiene una fila por pieza, con archivo, medidas, fotogramas, direcciones, fase, prioridad y roles que la usan. Son 1.306 piezas gráficas y 124 sonidos. El primer reino jugable necesita 304 piezas gráficas.
 
-| Categoría | Contenido | Fase 1 | Fase 2 | Fase 3 |
+| Categoría | Fase 1 | Fase 2 | Fase 3 | Piezas |
 | --- | --- | --- | --- | --- |
-| Terreno | 8 superficies con 3 variantes, transiciones, acantilados, agua animada | 1 bioma | 3 biomas | 6 biomas y ruinas |
-| Árboles | Por bioma: 3 especies, 3 tamaños, tocón y brote | 3 especies | 9 | 18 |
-| Arbustos y plantas | Bayas, hierbas, flores, setas, cultivos en 4 estados | 10 | 20 | 30 |
-| Rocas y vetas | Piedra, hierro, carbón, plata, sal; entera y agotada | 4 | 6 | 8 |
-| Edificios de asentamiento | Puestos en 3 niveles, casas, hoguera, empalizada | 8 puestos | 16 | 20 |
-| Capitales | Castillo, muralla, puertas, mercado, templo | 1 reino | 3 | 6 |
-| Construcción | Andamios, solar vacío, puesto vacío, en obras | 4 | 6 | 6 |
-| Ruinas | Torres, arcos, estatuas, calzadas, versión «eco» | 5 | 10 | 25 |
-| Interiores | Casa, taberna, tienda, taller, templo, salón del trono | 4 | 6 | 10 |
-| NPCs | Cuerpos, peinados, ropas y colores combinables; 3 edades | 12 bases | 24 | 40 |
-| Retratos de diálogo | Mercaderes, reyes y piezas combinables | 6 | 15 | 30 |
-| Fauna | Ciervo, conejo, gallina, oveja, vaca, caballo, pájaros | 6 | 7 | 10 |
-| Enemigos | Los diez de la tabla de combate | 0 | 8 | 10 |
-| Transporte | Carretilla, carro, caballo montado, barca | 1 | 3 | 4 |
-| Armas y asedio | Espada, lanza, hacha, maza, arco; catapulta, ariete | 0 | 7 | 10 |
-| Iconos de objetos | Materiales, comida, herramientas, equipo | 60 | 120 | 200 |
-| Interfaz | Marcos, botones, cursores, barras, rueda, libro, mapa, tipografía | Completa | Ampliación | Pulido |
-| Efectos | Astillas, chispas, polvo, humo, fuego, lluvia, nieve, niebla | 8 | 14 | 20 |
-| Estandartes | Escudo editable por el jugador: formas, colores, símbolos | 6 formas | 12 | 20 |
-| Música | Tema por reino, viaje, noche, tensión, coronación | 3 temas | 8 | 14 |
-| Sonido | Pasos por superficie, herramientas, animales, mercado, interfaz | 60 | 120 | 180 |
-| Textos | Diálogos, rumores, misiones, ayudas; preparados para traducir | Español e inglés | Igual | Más idiomas |
+| Terreno | 20 | 5 | 14 | 39 |
+| Vegetación y cultivos | 32 | 36 | 56 | 124 |
+| Rocas y vetas | 3 | 2 | 3 | 8 |
+| Edificios, obras y murallas | 55 | 30 | 9 | 94 |
+| Capitales | 10 | 20 | 30 | 60 |
+| Ruinas | 4 | 0 | 21 | 25 |
+| Interiores y muebles | 19 | 10 | 1 | 30 |
+| Atrezo del mundo | 15 | 4 | 1 | 20 |
+| Personaje jugador | 62 | 162 | 34 | 258 |
+| NPCs | 67 | 95 | 47 | 209 |
+| Retratos | 14 | 10 | 6 | 30 |
+| Fauna | 24 | 0 | 8 | 32 |
+| Enemigos | 0 | 18 | 6 | 24 |
+| Vehículos y asedio | 2 | 3 | 1 | 6 |
+| Iconos | 131 | 77 | 45 | 253 |
+| Interfaz | 41 | 4 | 3 | 48 |
+| Estandartes | 9 | 8 | 3 | 20 |
+| Efectos | 15 | 9 | 2 | 26 |
+| **Total gráfico** | 523 | 493 | 290 | **1.306** |
+| Sonido y música | 79 | 34 | 11 | 124 |
 
 ### Lo que no estabais contando
 

@@ -1,0 +1,547 @@
+{
+  "mejoras": {
+    "coste": [
+      1,
+      2.5,
+      6
+    ],
+    "produccion": [
+      1,
+      1.5,
+      2
+    ]
+  },
+  "puestos": [
+    {
+      "id": "lenera",
+      "nombre": "Leñera",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 120,
+      "coste_materiales": {
+        "madera": 10
+      },
+      "rol": "lenador_minero",
+      "consume_dia": {},
+      "produce_dia": {
+        "madera": 20
+      },
+      "nota": "",
+      "salario_dia": 12
+    },
+    {
+      "id": "mina",
+      "nombre": "Mina",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 3,
+      "coste_monedas": 200,
+      "coste_materiales": {
+        "madera": 20,
+        "piedra": 10
+      },
+      "rol": "lenador_minero",
+      "consume_dia": {},
+      "produce_dia": {
+        "mineral_hierro": 12
+      },
+      "nota": "Sobre una veta",
+      "salario_dia": 15
+    },
+    {
+      "id": "cantera",
+      "nombre": "Cantera",
+      "fase": 1,
+      "nivel_asentamiento": 2,
+      "celdas": 3,
+      "coste_monedas": 160,
+      "coste_materiales": {
+        "madera": 15
+      },
+      "rol": "lenador_minero",
+      "consume_dia": {},
+      "produce_dia": {
+        "piedra": 16,
+        "arcilla": 6
+      },
+      "nota": "Sobre roca",
+      "salario_dia": 12
+    },
+    {
+      "id": "huerto",
+      "nombre": "Huerto",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 3,
+      "coste_monedas": 100,
+      "coste_materiales": {
+        "madera": 10,
+        "semilla_trigo": 10
+      },
+      "rol": "campesino",
+      "consume_dia": {},
+      "produce_dia": {
+        "trigo": 12
+      },
+      "nota": "Rinde la mitad en invierno",
+      "salario_dia": 10
+    },
+    {
+      "id": "granja",
+      "nombre": "Granja",
+      "fase": 1,
+      "nivel_asentamiento": 2,
+      "celdas": 3,
+      "coste_monedas": 220,
+      "coste_materiales": {
+        "madera": 30,
+        "tablon": 10
+      },
+      "rol": "campesino",
+      "consume_dia": {
+        "trigo": 4
+      },
+      "produce_dia": {
+        "leche": 5,
+        "huevos": 4,
+        "lana": 3
+      },
+      "nota": "",
+      "salario_dia": 10
+    },
+    {
+      "id": "carbonera",
+      "nombre": "Carbonera",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 150,
+      "coste_materiales": {
+        "piedra": 15,
+        "arcilla": 10
+      },
+      "rol": "lenador_minero",
+      "consume_dia": {
+        "madera": 12
+      },
+      "produce_dia": {
+        "carbon": 10
+      },
+      "nota": "",
+      "salario_dia": 10
+    },
+    {
+      "id": "horno",
+      "nombre": "Horno",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 150,
+      "coste_materiales": {
+        "ladrillo": 20
+      },
+      "rol": "campesino",
+      "consume_dia": {
+        "trigo": 10
+      },
+      "produce_dia": {
+        "pan": 10
+      },
+      "nota": "",
+      "salario_dia": 12
+    },
+    {
+      "id": "herreria",
+      "nombre": "Herrería",
+      "fase": 1,
+      "nivel_asentamiento": 2,
+      "celdas": 3,
+      "coste_monedas": 400,
+      "coste_materiales": {
+        "ladrillo": 20,
+        "tablon": 15,
+        "piedra": 20
+      },
+      "rol": "herrero",
+      "consume_dia": {
+        "mineral_hierro": 10,
+        "carbon": 5
+      },
+      "produce_dia": {
+        "lingote_hierro": 5
+      },
+      "nota": "",
+      "salario_dia": 25
+    },
+    {
+      "id": "cabana_caza",
+      "nombre": "Cabaña de caza",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 180,
+      "coste_materiales": {
+        "madera": 20,
+        "fibra": 10
+      },
+      "rol": "montero",
+      "consume_dia": {},
+      "produce_dia": {
+        "carne": 6,
+        "cuero": 2
+      },
+      "nota": "",
+      "salario_dia": 14
+    },
+    {
+      "id": "tienda",
+      "nombre": "Tienda",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 300,
+      "coste_materiales": {
+        "tablon": 15,
+        "tela": 2
+      },
+      "rol": "comerciante",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Vende excedentes por hasta 150 monedas al día, multiplicado por la producción del grado",
+      "salario_dia": 18
+    },
+    {
+      "id": "casa_consejo",
+      "nombre": "Casa del consejo",
+      "fase": 1,
+      "nivel_asentamiento": 3,
+      "celdas": 3,
+      "coste_monedas": 600,
+      "coste_materiales": {
+        "tablon": 30,
+        "ladrillo": 30
+      },
+      "rol": "senescal",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Gobierna cuando no estás; permite la cola larga",
+      "salario_dia": 40
+    },
+    {
+      "id": "capilla",
+      "nombre": "Capilla de la Lumbre",
+      "fase": 2,
+      "nivel_asentamiento": 3,
+      "celdas": 3,
+      "coste_monedas": 450,
+      "coste_materiales": {
+        "ladrillo": 40,
+        "vela": 6
+      },
+      "rol": "clerigo",
+      "consume_dia": {
+        "vela": 1
+      },
+      "produce_dia": {},
+      "nota": "Felicidad y donativos: 5 monedas al día por cada 10 habitantes",
+      "salario_dia": 8
+    },
+    {
+      "id": "enfermeria",
+      "nombre": "Enfermería",
+      "fase": 2,
+      "nivel_asentamiento": 3,
+      "celdas": 1,
+      "coste_monedas": 380,
+      "coste_materiales": {
+        "tablon": 20,
+        "tela": 4
+      },
+      "rol": "boticario",
+      "consume_dia": {
+        "hierbas": 12,
+        "agua": 4
+      },
+      "produce_dia": {
+        "remedio": 4
+      },
+      "nota": "Cura heridos y frena epidemias",
+      "salario_dia": 20
+    },
+    {
+      "id": "establo",
+      "nombre": "Establo",
+      "fase": 2,
+      "nivel_asentamiento": 3,
+      "celdas": 3,
+      "coste_monedas": 500,
+      "coste_materiales": {
+        "tablon": 40,
+        "clavos": 20
+      },
+      "rol": "campesino",
+      "consume_dia": {
+        "trigo": 6
+      },
+      "produce_dia": {},
+      "nota": "Guarda 6 caballos; permite caballería",
+      "salario_dia": 10
+    },
+    {
+      "id": "taller",
+      "nombre": "Taller",
+      "fase": 2,
+      "nivel_asentamiento": 4,
+      "celdas": 3,
+      "coste_monedas": 700,
+      "coste_materiales": {
+        "tablon": 40,
+        "lingote_hierro": 6
+      },
+      "rol": "herrero",
+      "consume_dia": {
+        "tablon": 8,
+        "clavos": 6
+      },
+      "produce_dia": {},
+      "nota": "Repara, mejora murallas y construye ingenios",
+      "salario_dia": 25
+    },
+    {
+      "id": "cuartel",
+      "nombre": "Cuartel",
+      "fase": 2,
+      "nivel_asentamiento": 3,
+      "celdas": 3,
+      "coste_monedas": 650,
+      "coste_materiales": {
+        "ladrillo": 40,
+        "tablon": 20
+      },
+      "rol": "guerrero",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Entrena milicia y lanceros; 10 plazas de guardia",
+      "salario_dia": 8
+    },
+    {
+      "id": "campo_tiro",
+      "nombre": "Campo de tiro",
+      "fase": 2,
+      "nivel_asentamiento": 3,
+      "celdas": 3,
+      "coste_monedas": 300,
+      "coste_materiales": {
+        "tablon": 20,
+        "fibra": 20
+      },
+      "rol": "montero",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Permite arqueros",
+      "salario_dia": 14
+    },
+    {
+      "id": "torre",
+      "nombre": "Torre de vigía",
+      "fase": 2,
+      "nivel_asentamiento": 3,
+      "celdas": 1,
+      "coste_monedas": 350,
+      "coste_materiales": {
+        "piedra": 60,
+        "tablon": 10
+      },
+      "rol": "guerrero",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Revela 3 comarcas y avisa de invasiones",
+      "salario_dia": 8
+    },
+    {
+      "id": "embajada",
+      "nombre": "Embajada",
+      "fase": 2,
+      "nivel_asentamiento": 4,
+      "celdas": 3,
+      "coste_monedas": 900,
+      "coste_materiales": {
+        "ladrillo": 60,
+        "tela": 6
+      },
+      "rol": "senescal",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Un tratado más y +5 de relación por estación",
+      "salario_dia": 40
+    },
+    {
+      "id": "puerto",
+      "nombre": "Puerto",
+      "fase": 3,
+      "nivel_asentamiento": 3,
+      "celdas": 7,
+      "coste_monedas": 1100,
+      "coste_materiales": {
+        "tablon": 80,
+        "clavos": 40
+      },
+      "rol": "comerciante",
+      "consume_dia": {},
+      "produce_dia": {
+        "pescado": 14
+      },
+      "nota": "Solo en costa; abre rutas marítimas",
+      "salario_dia": 18
+    },
+    {
+      "id": "academia",
+      "nombre": "Academia",
+      "fase": 3,
+      "nivel_asentamiento": 4,
+      "celdas": 3,
+      "coste_monedas": 1000,
+      "coste_materiales": {
+        "ladrillo": 60,
+        "vidrio": 8
+      },
+      "rol": "senescal",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "+10 % de puntos de estadística para los habitantes",
+      "salario_dia": 40
+    },
+    {
+      "id": "casa_reliquias",
+      "nombre": "Casa de reliquias",
+      "fase": 3,
+      "nivel_asentamiento": 4,
+      "celdas": 3,
+      "coste_monedas": 1200,
+      "coste_materiales": {
+        "ladrillo": 50,
+        "piedra_antigua": 6
+      },
+      "rol": "reliquiero",
+      "consume_dia": {},
+      "produce_dia": {},
+      "nota": "Atrae peregrinos: 10 monedas al día por reliquia expuesta",
+      "salario_dia": 30
+    }
+  ],
+  "construcciones": [
+    {
+      "id": "hoguera_asentamiento",
+      "nombre": "Hoguera del asentamiento",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 0,
+      "coste_materiales": {},
+      "nota": "Centro y punto de reaparición"
+    },
+    {
+      "id": "casa",
+      "nombre": "Casa",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 80,
+      "coste_materiales": {
+        "madera": 15,
+        "piedra": 5
+      },
+      "nota": "4 camas"
+    },
+    {
+      "id": "almacen",
+      "nombre": "Almacén",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 120,
+      "coste_materiales": {
+        "tablon": 15
+      },
+      "nota": "400 unidades"
+    },
+    {
+      "id": "taberna",
+      "nombre": "Taberna",
+      "fase": 1,
+      "nivel_asentamiento": 2,
+      "celdas": 3,
+      "coste_monedas": 350,
+      "coste_materiales": {
+        "tablon": 25,
+        "ladrillo": 10
+      },
+      "nota": "2 candidatos nuevos al día"
+    },
+    {
+      "id": "gremio",
+      "nombre": "Gremio",
+      "fase": 1,
+      "nivel_asentamiento": 2,
+      "celdas": 3,
+      "coste_monedas": 500,
+      "coste_materiales": {
+        "tablon": 25,
+        "ladrillo": 20
+      },
+      "nota": "Cambiar de rol sin viajar"
+    },
+    {
+      "id": "empalizada",
+      "nombre": "Empalizada",
+      "fase": 1,
+      "nivel_asentamiento": 1,
+      "celdas": 1,
+      "coste_monedas": 10,
+      "coste_materiales": {
+        "madera": 6
+      },
+      "nota": "Por celda"
+    },
+    {
+      "id": "muralla",
+      "nombre": "Muralla de piedra",
+      "fase": 2,
+      "nivel_asentamiento": 4,
+      "celdas": 1,
+      "coste_monedas": 40,
+      "coste_materiales": {
+        "piedra": 20
+      },
+      "nota": "Por celda"
+    },
+    {
+      "id": "puerta_muralla",
+      "nombre": "Puerta de muralla",
+      "fase": 2,
+      "nivel_asentamiento": 4,
+      "celdas": 1,
+      "coste_monedas": 200,
+      "coste_materiales": {
+        "tablon": 20,
+        "lingote_hierro": 4
+      },
+      "nota": ""
+    },
+    {
+      "id": "castillo",
+      "nombre": "Castillo",
+      "fase": 2,
+      "nivel_asentamiento": 5,
+      "celdas": 7,
+      "coste_monedas": 5000,
+      "coste_materiales": {
+        "ladrillo": 400,
+        "tablon": 200,
+        "lingote_hierro": 40
+      },
+      "nota": "Sede del rey"
+    }
+  ]
+}

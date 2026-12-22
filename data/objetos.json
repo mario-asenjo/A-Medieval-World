@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "madera",
+    "nombre": "Madera",
+    "categoria": "material",
+    "valor": 2,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Talar"
+  },
+  {
+    "id": "piedra",
+    "nombre": "Piedra",
+    "categoria": "material",
+    "valor": 2,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Agotar rocas o cantera"
+  },
+  {
+    "id": "trigo",
+    "nombre": "Trigo",
+    "categoria": "material",
+    "valor": 3,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Huerto o segar cultivos"
+  },
+  {
+    "id": "carbon",
+    "nombre": "Carbón",
+    "categoria": "material",
+    "valor": 4,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "mineral_hierro",
+    "nombre": "Mineral de hierro",
+    "categoria": "material",
+    "valor": 5,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Vetas de hierro o mina"
+  },
+  {
+    "id": "lingote_hierro",
+    "nombre": "Lingote de hierro",
+    "categoria": "material",
+    "valor": 22,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "resina",
+    "nombre": "Resina común",
+    "categoria": "material",
+    "valor": 3,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Talar pinos"
+  },
+  {
+    "id": "fibra",
+    "nombre": "Fibra vegetal",
+    "categoria": "material",
+    "valor": 2,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar juncos y lino"
+  },
+  {
+    "id": "hilo",
+    "nombre": "Hilo",
+    "categoria": "material",
+    "valor": 5,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cuero",
+    "nombre": "Cuero",
+    "categoria": "material",
+    "valor": 8,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Cazar o cabaña de caza"
+  },
+  {
+    "id": "hierbas",
+    "nombre": "Hierbas",
+    "categoria": "material",
+    "valor": 4,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar"
+  },
+  {
+    "id": "agua",
+    "nombre": "Agua",
+    "categoria": "material",
+    "valor": 1,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Llenar el cubo en río o pozo"
+  },
+  {
+    "id": "arcilla",
+    "nombre": "Arcilla",
+    "categoria": "material",
+    "valor": 2,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Orillas de río o cantera"
+  },
+  {
+    "id": "ladrillo",
+    "nombre": "Ladrillo",
+    "categoria": "material",
+    "valor": 4,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "tablon",
+    "nombre": "Tablón",
+    "categoria": "material",
+    "valor": 5,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "clavos",
+    "nombre": "Clavos",
+    "categoria": "material",
+    "valor": 3,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "lana",
+    "nombre": "Lana",
+    "categoria": "material",
+    "valor": 5,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Esquilar ovejas o granja"
+  },
+  {
+    "id": "tela",
+    "nombre": "Tela",
+    "categoria": "material",
+    "valor": 14,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cera",
+    "nombre": "Cera",
+    "categoria": "material",
+    "valor": 4,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar colmenas"
+  },
+  {
+    "id": "hueso",
+    "nombre": "Hueso",
+    "categoria": "material",
+    "valor": 3,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Cazar"
+  },
+  {
+    "id": "semilla_trigo",
+    "nombre": "Semilla de trigo",
+    "categoria": "material",
+    "valor": 1,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Segar o comprar"
+  },
+  {
+    "id": "brote_arbol",
+    "nombre": "Brote de árbol",
+    "categoria": "material",
+    "valor": 2,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Talar"
+  },
+  {
+    "id": "lana_fina",
+    "nombre": "Lana fina",
+    "categoria": "material",
+    "valor": 14,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": "valdorna",
+    "obtencion": "Comprar en Valdorna"
+  },
+  {
+    "id": "plata",
+    "nombre": "Plata",
+    "categoria": "material",
+    "valor": 30,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": "penahierro",
+    "obtencion": "Vetas de plata en Peñahierro"
+  },
+  {
+    "id": "resina_noble",
+    "nombre": "Resina noble",
+    "categoria": "material",
+    "valor": 18,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": "sombraverde",
+    "obtencion": "Bosque antiguo de Sombraverde"
+  },
+  {
+    "id": "sal",
+    "nombre": "Sal",
+    "categoria": "material",
+    "valor": 10,
+    "pila": 20,
+    "fase": 1,
+    "exclusivo_de": "costasal",
+    "obtencion": "Salinas de Costasal"
+  },
+  {
+    "id": "piel_lobo",
+    "nombre": "Piel de lobo",
+    "categoria": "material",
+    "valor": 12,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Vencer lobos"
+  },
+  {
+    "id": "piel_oso",
+    "nombre": "Piel de oso",
+    "categoria": "material",
+    "valor": 40,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Vencer osos"
+  },
+  {
+    "id": "colmillo",
+    "nombre": "Colmillo",
+    "categoria": "material",
+    "valor": 10,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Vencer jabalíes"
+  },
+  {
+    "id": "lingote_acero",
+    "nombre": "Lingote de acero",
+    "categoria": "material",
+    "valor": 60,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "incienso",
+    "nombre": "Incienso",
+    "categoria": "material",
+    "valor": 14,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "madera_noble",
+    "nombre": "Madera noble",
+    "categoria": "material",
+    "valor": 12,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "sombraverde",
+    "obtencion": "Árboles nobles de Sombraverde"
+  },
+  {
+    "id": "tintes",
+    "nombre": "Tintes",
+    "categoria": "material",
+    "valor": 16,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "costasal",
+    "obtencion": "Comprar en Costasal"
+  },
+  {
+    "id": "pieles",
+    "nombre": "Pieles nobles",
+    "categoria": "material",
+    "valor": 25,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "nevalta",
+    "obtencion": "Cazar o comprar en Nevalta"
+  },
+  {
+    "id": "vidrio",
+    "nombre": "Vidrio",
+    "categoria": "material",
+    "valor": 20,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "ocreria",
+    "obtencion": "Comprar en Ocrería"
+  },
+  {
+    "id": "azafran",
+    "nombre": "Azafrán",
+    "categoria": "material",
+    "valor": 40,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "ocreria",
+    "obtencion": "Comprar en Ocrería"
+  },
+  {
+    "id": "musgo_pena",
+    "nombre": "Musgo de peña",
+    "categoria": "material",
+    "valor": 8,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "penahierro",
+    "obtencion": "Recolectar en Peñahierro"
+  },
+  {
+    "id": "helecho_sombra",
+    "nombre": "Helecho umbrío",
+    "categoria": "material",
+    "valor": 8,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "sombraverde",
+    "obtencion": "Recolectar en Sombraverde"
+  },
+  {
+    "id": "alga_costa",
+    "nombre": "Alga roja",
+    "categoria": "material",
+    "valor": 8,
+    "pila": 20,
+    "fase": 2,
+    "exclusivo_de": "costasal",
+    "obtencion": "Recolectar en Costasal"
+  },
+  {
+    "id": "ambar",
+    "nombre": "Ámbar",
+    "categoria": "material",
+    "valor": 35,
+    "pila": 20,
+    "fase": 3,
+    "exclusivo_de": "nevalta",
+    "obtencion": "Vetas de ámbar en Nevalta"
+  },
+  {
+    "id": "liquen_hielo",
+    "nombre": "Liquen de hielo",
+    "categoria": "material",
+    "valor": 8,
+    "pila": 20,
+    "fase": 3,
+    "exclusivo_de": "nevalta",
+    "obtencion": "Recolectar en Nevalta"
+  },
+  {
+    "id": "flor_canon",
+    "nombre": "Flor de cañón",
+    "categoria": "material",
+    "valor": 8,
+    "pila": 20,
+    "fase": 3,
+    "exclusivo_de": "ocreria",
+    "obtencion": "Recolectar en Ocrería"
+  },
+  {
+    "id": "piedra_antigua",
+    "nombre": "Piedra antigua",
+    "categoria": "material",
+    "valor": 45,
+    "pila": 20,
+    "fase": 3,
+    "exclusivo_de": "corona_hundida",
+    "obtencion": "Ruinas de la Corona Hundida"
+  },
+  {
+    "id": "fragmento_inscripcion",
+    "nombre": "Fragmento de inscripción",
+    "categoria": "material",
+    "valor": 20,
+    "pila": 20,
+    "fase": 3,
+    "exclusivo_de": "corona_hundida",
+    "obtencion": "Ruinas"
+  },
+  {
+    "id": "pan",
+    "nombre": "Pan",
+    "categoria": "comida",
+    "valor": 5,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "carne",
+    "nombre": "Carne",
+    "categoria": "comida",
+    "valor": 4,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Cazar"
+  },
+  {
+    "id": "carne_asada",
+    "nombre": "Carne asada",
+    "categoria": "comida",
+    "valor": 7,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "bayas",
+    "nombre": "Bayas",
+    "categoria": "comida",
+    "valor": 2,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar"
+  },
+  {
+    "id": "setas",
+    "nombre": "Setas",
+    "categoria": "comida",
+    "valor": 3,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar"
+  },
+  {
+    "id": "manzana",
+    "nombre": "Manzana",
+    "categoria": "comida",
+    "valor": 2,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar de manzanos"
+  },
+  {
+    "id": "huevos",
+    "nombre": "Huevos",
+    "categoria": "comida",
+    "valor": 3,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Granja"
+  },
+  {
+    "id": "leche",
+    "nombre": "Leche",
+    "categoria": "comida",
+    "valor": 3,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Granja"
+  },
+  {
+    "id": "queso",
+    "nombre": "Queso",
+    "categoria": "comida",
+    "valor": 8,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "pescado",
+    "nombre": "Pescado",
+    "categoria": "comida",
+    "valor": 5,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": "costasal",
+    "obtencion": "Pescar, puerto o comprar en Costasal"
+  },
+  {
+    "id": "pescado_asado",
+    "nombre": "Pescado asado",
+    "categoria": "comida",
+    "valor": 8,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "guiso",
+    "nombre": "Guiso",
+    "categoria": "comida",
+    "valor": 14,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cerveza",
+    "nombre": "Cerveza",
+    "categoria": "comida",
+    "valor": 9,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "empanada",
+    "nombre": "Empanada de viaje",
+    "categoria": "comida",
+    "valor": 18,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "miel",
+    "nombre": "Miel",
+    "categoria": "comida",
+    "valor": 6,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Recolectar colmenas"
+  },
+  {
+    "id": "antorcha",
+    "nombre": "Antorcha",
+    "categoria": "consumible",
+    "valor": 8,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "trampa_lazo",
+    "nombre": "Trampa de lazo",
+    "categoria": "consumible",
+    "valor": 8,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "vela",
+    "nombre": "Vela",
+    "categoria": "consumible",
+    "valor": 9,
+    "pila": 10,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "remedio",
+    "nombre": "Remedio",
+    "categoria": "consumible",
+    "valor": 18,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "unguento",
+    "nombre": "Ungüento",
+    "categoria": "consumible",
+    "valor": 34,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "antidoto",
+    "nombre": "Antídoto",
+    "categoria": "consumible",
+    "valor": 28,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "tonico",
+    "nombre": "Tónico de aguante",
+    "categoria": "consumible",
+    "valor": 26,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cepo_hierro",
+    "nombre": "Cepo de hierro",
+    "categoria": "consumible",
+    "valor": 36,
+    "pila": 10,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "infusion_calor",
+    "nombre": "Infusión de calor",
+    "categoria": "consumible",
+    "valor": 32,
+    "pila": 10,
+    "fase": 3,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "hacha_gastada",
+    "nombre": "Hacha gastada",
+    "categoria": "herramienta",
+    "valor": 4,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Objeto inicial"
+  },
+  {
+    "id": "hacha_piedra",
+    "nombre": "Hacha de piedra",
+    "categoria": "herramienta",
+    "valor": 14,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "hacha_hierro",
+    "nombre": "Hacha de hierro",
+    "categoria": "herramienta",
+    "valor": 70,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "pico_piedra",
+    "nombre": "Pico de piedra",
+    "categoria": "herramienta",
+    "valor": 14,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "pico_hierro",
+    "nombre": "Pico de hierro",
+    "categoria": "herramienta",
+    "valor": 70,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "hoz_hierro",
+    "nombre": "Hoz de hierro",
+    "categoria": "herramienta",
+    "valor": 40,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "azada_hierro",
+    "nombre": "Azada de hierro",
+    "categoria": "herramienta",
+    "valor": 40,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "martillo_herrero",
+    "nombre": "Martillo de herrero",
+    "categoria": "herramienta",
+    "valor": 66,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cuchillo_monte",
+    "nombre": "Cuchillo de monte",
+    "categoria": "herramienta",
+    "valor": 40,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cubo",
+    "nombre": "Cubo",
+    "categoria": "herramienta",
+    "valor": 20,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cuerno",
+    "nombre": "Cuerno de llamada",
+    "categoria": "herramienta",
+    "valor": 30,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Regalo al ascender a vecino"
+  },
+  {
+    "id": "hacha_acero",
+    "nombre": "Hacha de acero",
+    "categoria": "herramienta",
+    "valor": 180,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "pico_acero",
+    "nombre": "Pico de acero",
+    "categoria": "herramienta",
+    "valor": 180,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cana_pescar",
+    "nombre": "Caña de pescar",
+    "categoria": "herramienta",
+    "valor": 20,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "farol",
+    "nombre": "Farol",
+    "categoria": "herramienta",
+    "valor": 56,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "catalejo",
+    "nombre": "Catalejo",
+    "categoria": "herramienta",
+    "valor": 92,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "mortero",
+    "nombre": "Mortero de botica",
+    "categoria": "herramienta",
+    "valor": 40,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "incensario",
+    "nombre": "Incensario",
+    "categoria": "herramienta",
+    "valor": 80,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cincel_reliquias",
+    "nombre": "Cincel de reliquias",
+    "categoria": "herramienta",
+    "valor": 150,
+    "pila": 1,
+    "fase": 3,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "espada_hierro",
+    "nombre": "Espada de hierro",
+    "categoria": "arma",
+    "valor": 95,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "lanza_hierro",
+    "nombre": "Lanza de hierro",
+    "categoria": "arma",
+    "valor": 60,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "hacha_guerra",
+    "nombre": "Hacha de guerra",
+    "categoria": "arma",
+    "valor": 100,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "maza_hierro",
+    "nombre": "Maza de hierro",
+    "categoria": "arma",
+    "valor": 90,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "arco",
+    "nombre": "Arco",
+    "categoria": "arma",
+    "valor": 45,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "ballesta",
+    "nombre": "Ballesta",
+    "categoria": "arma",
+    "valor": 120,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "escudo_madera",
+    "nombre": "Escudo de madera",
+    "categoria": "arma",
+    "valor": 40,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "escudo_hierro",
+    "nombre": "Escudo de hierro",
+    "categoria": "arma",
+    "valor": 100,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "espada_acero",
+    "nombre": "Espada de acero",
+    "categoria": "arma",
+    "valor": 240,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "flecha",
+    "nombre": "Flecha",
+    "categoria": "municion",
+    "valor": 2,
+    "pila": 50,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "virote",
+    "nombre": "Virote",
+    "categoria": "municion",
+    "valor": 4,
+    "pila": 50,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "harapos",
+    "nombre": "Harapos",
+    "categoria": "armadura",
+    "valor": 2,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Objeto inicial"
+  },
+  {
+    "id": "ropa_trabajo",
+    "nombre": "Ropa de trabajo",
+    "categoria": "armadura",
+    "valor": 40,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "peto_cuero",
+    "nombre": "Peto de cuero",
+    "categoria": "armadura",
+    "valor": 75,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "cota_malla",
+    "nombre": "Cota de malla",
+    "categoria": "armadura",
+    "valor": 260,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "armadura_placas",
+    "nombre": "Armadura de placas",
+    "categoria": "armadura",
+    "valor": 680,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "armadura_regia",
+    "nombre": "Armadura regia",
+    "categoria": "armadura",
+    "valor": 1600,
+    "pila": 1,
+    "fase": 3,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "mochila_cuero",
+    "nombre": "Mochila de cuero",
+    "categoria": "equipo",
+    "valor": 90,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "mochila_viaje",
+    "nombre": "Mochila de viaje",
+    "categoria": "equipo",
+    "valor": 220,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "silla_montar",
+    "nombre": "Silla de montar",
+    "categoria": "equipo",
+    "valor": 140,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "estandarte",
+    "nombre": "Estandarte",
+    "categoria": "equipo",
+    "valor": 60,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "libro_mercado",
+    "nombre": "Libro de mercado",
+    "categoria": "documento",
+    "valor": 0,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Primera venta"
+  },
+  {
+    "id": "libro_recetas",
+    "nombre": "Libro de recetas",
+    "categoria": "documento",
+    "valor": 60,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Comerciantes y maestros"
+  },
+  {
+    "id": "mapa_comarca",
+    "nombre": "Mapa de comarca",
+    "categoria": "documento",
+    "valor": 30,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Comerciantes y montero"
+  },
+  {
+    "id": "carta_fundacion",
+    "nombre": "Carta de fundación",
+    "categoria": "documento",
+    "valor": 1500,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Compra en el gremio con rango de vecino"
+  },
+  {
+    "id": "contrato",
+    "nombre": "Contrato de trabajo",
+    "categoria": "documento",
+    "valor": 0,
+    "pila": 1,
+    "fase": 1,
+    "exclusivo_de": null,
+    "obtencion": "Contratar a alguien"
+  },
+  {
+    "id": "tratado",
+    "nombre": "Tratado",
+    "categoria": "documento",
+    "valor": 0,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Firmar en diplomacia"
+  },
+  {
+    "id": "orden_real",
+    "nombre": "Orden real",
+    "categoria": "documento",
+    "valor": 0,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Decreto de un rey"
+  },
+  {
+    "id": "amuleto_lumbre",
+    "nombre": "Amuleto de la Lumbre",
+    "categoria": "reliquia",
+    "valor": 60,
+    "pila": 1,
+    "fase": 2,
+    "exclusivo_de": null,
+    "obtencion": "Crafteo"
+  },
+  {
+    "id": "reliquia_menor",
+    "nombre": "Reliquia menor",
+    "categoria": "reliquia",
+    "valor": 150,
+    "pila": 1,
+    "fase": 3,
+    "exclusivo_de": null,
+    "obtencion": "Ruinas"
+  },
+  {
+    "id": "reliquia_mayor",
+    "nombre": "Reliquia mayor",
+    "categoria": "reliquia",
+    "valor": 800,
+    "pila": 1,
+    "fase": 3,
+    "exclusivo_de": null,
+    "obtencion": "Guardián de piedra"
+  },
+  {
+    "id": "corona_antigua",
+    "nombre": "Corona antigua",
+    "categoria": "reliquia",
+    "valor": 2500,
+    "pila": 1,
+    "fase": 3,
+    "exclusivo_de": null,
+    "obtencion": "Restaurar la Corona Hundida"
+  }
+]

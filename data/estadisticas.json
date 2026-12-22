@@ -1,0 +1,178 @@
+[
+  {
+    "id": "tala",
+    "nombre": "Tala",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Talar un árbol pequeño",
+        "puntos": 3
+      },
+      {
+        "accion": "Talar un árbol mediano",
+        "puntos": 4
+      },
+      {
+        "accion": "Talar un árbol grande",
+        "puntos": 8
+      },
+      {
+        "accion": "Plantar un brote",
+        "puntos": 2
+      }
+    ]
+  },
+  {
+    "id": "mineria",
+    "nombre": "Minería",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Agotar una roca",
+        "puntos": 4
+      },
+      {
+        "accion": "Agotar una veta de hierro",
+        "puntos": 6
+      },
+      {
+        "accion": "Agotar una veta de plata",
+        "puntos": 12
+      }
+    ]
+  },
+  {
+    "id": "artesania",
+    "nombre": "Artesanía",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Craftear",
+        "puntos": "según receta"
+      },
+      {
+        "accion": "Reparar un objeto",
+        "puntos": 4
+      }
+    ]
+  },
+  {
+    "id": "comercio",
+    "nombre": "Comercio",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Cada 20 monedas de beneficio en una venta",
+        "puntos": 2
+      },
+      {
+        "accion": "Anotar precios de un reino por primera vez en el día",
+        "puntos": 10
+      },
+      {
+        "accion": "Cerrar un regateo",
+        "puntos": 8
+      }
+    ]
+  },
+  {
+    "id": "combate",
+    "nombre": "Combate",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Vencer a un enemigo, por nivel de peligro",
+        "puntos": 12
+      },
+      {
+        "accion": "Bloqueo justo",
+        "puntos": 2
+      },
+      {
+        "accion": "Entrenar una hora de juego en el cuartel",
+        "puntos": 8
+      }
+    ]
+  },
+  {
+    "id": "supervivencia",
+    "nombre": "Supervivencia",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Recolectar una planta",
+        "puntos": 2
+      },
+      {
+        "accion": "Cazar una presa pequeña",
+        "puntos": 6
+      },
+      {
+        "accion": "Cazar una presa grande",
+        "puntos": 12
+      },
+      {
+        "accion": "Segar una celda de cultivo",
+        "puntos": 3
+      },
+      {
+        "accion": "Descubrir una comarca",
+        "puntos": 10
+      }
+    ]
+  },
+  {
+    "id": "liderazgo",
+    "nombre": "Liderazgo",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Encargo cumplido por otro",
+        "puntos": 3
+      },
+      {
+        "accion": "Contratar a alguien",
+        "puntos": 10
+      },
+      {
+        "accion": "Resolver una petición del asentamiento",
+        "puntos": 20
+      },
+      {
+        "accion": "Ganar una batalla al mando",
+        "puntos": 80
+      }
+    ]
+  },
+  {
+    "id": "fe",
+    "nombre": "Fe",
+    "maximo": 100,
+    "coste_nivel": "20 + 2 * nivel_actual",
+    "acciones": [
+      {
+        "accion": "Rito en una capilla o altar",
+        "puntos": 6
+      },
+      {
+        "accion": "Curar a un aliado",
+        "puntos": 10
+      },
+      {
+        "accion": "Preparar un remedio",
+        "puntos": "según receta"
+      },
+      {
+        "accion": "Restaurar una ruina",
+        "puntos": 60
+      }
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+id,archivo,categoria,descripcion,segundos,variantes,bucle,fase,entrega,prioridad,roles
+musica_valdorna_dia,assets/audio/musica/musica_valdorna_dia.ogg,musica,"Tema de Valdorna: cuerdas y flauta, luminoso",150,1,si,1,1A,B,
+musica_viaje,assets/audio/musica/musica_viaje.ogg,musica,Viaje por los caminos,150,1,si,1,1A,B,
+musica_noche,assets/audio/musica/musica_noche.ogg,musica,Noche tranquila,120,1,si,1,1A,B,
+musica_asentamiento,assets/audio/musica/musica_asentamiento.ogg,musica,"Tu asentamiento, crece por capas con el nivel",150,1,si,1,1B,B,
+musica_titulo,assets/audio/musica/musica_titulo.ogg,musica,Tema principal,120,1,si,1,1C,B,
+musica_invierno,assets/audio/musica/musica_invierno.ogg,musica,Invierno,120,1,si,1,1C,B,
+musica_combate,assets/audio/musica/musica_combate.ogg,musica,Combate,90,1,si,2,2A,B,
+musica_batalla,assets/audio/musica/musica_batalla.ogg,musica,Batalla e invasión,120,1,si,2,2B,B,
+musica_penahierro,assets/audio/musica/musica_penahierro.ogg,musica,Tema de Peñahierro: coro grave y yunques,150,1,si,2,2C,B,
+musica_sombraverde,assets/audio/musica/musica_sombraverde.ogg,musica,Tema de Sombraverde: arpa y madera,150,1,si,2,2C,B,
+musica_coronacion,assets/audio/musica/musica_coronacion.ogg,musica,Coronación,90,1,si,2,2C,B,
+musica_costasal,assets/audio/musica/musica_costasal.ogg,musica,Tema de Costasal: acordeón y olas,150,1,si,3,3,B,
+musica_nevalta,assets/audio/musica/musica_nevalta.ogg,musica,Tema de Nevalta: voz sola y tambor,150,1,si,3,3,B,
+musica_ocreria,assets/audio/musica/musica_ocreria.ogg,musica,Tema de Ocrería: laúd y percusión,150,1,si,3,3,B,
+musica_corona_hundida,assets/audio/musica/musica_corona_hundida.ogg,musica,Corona Hundida: campanas lejanas,180,1,si,3,3,B,
+ambiente_pradera,assets/audio/ambiente/ambiente_pradera.ogg,ambiente,Pradera de día,60,1,si,1,1A,B,
+ambiente_noche,assets/audio/ambiente/ambiente_noche.ogg,ambiente,Grillos y búhos,60,1,si,1,1A,B,
+ambiente_rio,assets/audio/ambiente/ambiente_rio.ogg,ambiente,Río,60,1,si,1,1A,B,
+ambiente_bosque,assets/audio/ambiente/ambiente_bosque.ogg,ambiente,Bosque,60,1,si,1,1A,B,
+ambiente_ciudad,assets/audio/ambiente/ambiente_ciudad.ogg,ambiente,Bullicio de ciudad,60,1,si,1,1A,B,
+ambiente_taberna,assets/audio/ambiente/ambiente_taberna.ogg,ambiente,Interior de taberna,60,1,si,1,1B,B,
+ambiente_fragua,assets/audio/ambiente/ambiente_fragua.ogg,ambiente,Interior de fragua,60,1,si,1,1A,B,
+ambiente_lluvia,assets/audio/ambiente/ambiente_lluvia.ogg,ambiente,Lluvia,60,1,si,1,1C,B,
+ambiente_viento_nieve,assets/audio/ambiente/ambiente_viento_nieve.ogg,ambiente,Viento con nieve,60,1,si,1,1C,B,
+ambiente_montana,assets/audio/ambiente/ambiente_montana.ogg,ambiente,Alta montaña,60,1,si,2,2C,B,
+ambiente_bosque_antiguo,assets/audio/ambiente/ambiente_bosque_antiguo.ogg,ambiente,Bosque antiguo,60,1,si,2,2C,B,
+ambiente_mar,assets/audio/ambiente/ambiente_mar.ogg,ambiente,Mar y gaviotas,60,1,si,3,3,B,
+ambiente_desierto,assets/audio/ambiente/ambiente_desierto.ogg,ambiente,Desierto,60,1,si,3,3,B,
+ambiente_ruinas,assets/audio/ambiente/ambiente_ruinas.ogg,ambiente,Ruinas,60,1,si,3,3,B,
+pasos_hierba,assets/audio/pasos/pasos_hierba.ogg,pasos,Pasos sobre hierba,0.3,6,no,1,0,A,
+pasos_tierra,assets/audio/pasos/pasos_tierra.ogg,pasos,Pasos sobre tierra,0.3,6,no,1,1A,A,
+pasos_piedra,assets/audio/pasos/pasos_piedra.ogg,pasos,Pasos sobre piedra,0.3,6,no,1,1A,A,
+pasos_madera,assets/audio/pasos/pasos_madera.ogg,pasos,Pasos sobre madera,0.3,6,no,1,1A,A,
+pasos_agua,assets/audio/pasos/pasos_agua.ogg,pasos,Pasos sobre agua,0.3,6,no,1,1A,A,
+pasos_arena,assets/audio/pasos/pasos_arena.ogg,pasos,Pasos sobre arena,0.3,6,no,3,3,A,
+pasos_nieve,assets/audio/pasos/pasos_nieve.ogg,pasos,Pasos sobre nieve,0.3,6,no,1,1C,A,
+efecto_hacha_golpe,assets/audio/efectos/efecto_hacha_golpe.ogg,efectos,Hacha contra tronco,0.3,5,no,1,0,A,lenador_minero
+efecto_arbol_cae,assets/audio/efectos/efecto_arbol_cae.ogg,efectos,Árbol que cae,2,3,no,1,0,A,lenador_minero
+efecto_pico_golpe,assets/audio/efectos/efecto_pico_golpe.ogg,efectos,Pico contra roca,0.3,5,no,1,1A,A,lenador_minero
+efecto_roca_rompe,assets/audio/efectos/efecto_roca_rompe.ogg,efectos,Roca que se rompe,1,3,no,1,1A,A,lenador_minero
+efecto_recoger,assets/audio/efectos/efecto_recoger.ogg,efectos,Recoger objeto,0.3,4,no,1,0,A,
+efecto_planta_arrancar,assets/audio/efectos/efecto_planta_arrancar.ogg,efectos,Arrancar planta,0.4,3,no,1,1A,A,
+efecto_segar,assets/audio/efectos/efecto_segar.ogg,efectos,Segar,0.4,4,no,1,1B,B,campesino
+efecto_sembrar,assets/audio/efectos/efecto_sembrar.ogg,efectos,Sembrar,0.5,3,no,1,1B,B,campesino
+efecto_martillo_yunque,assets/audio/efectos/efecto_martillo_yunque.ogg,efectos,Martillo en yunque,0.4,5,no,1,1A,A,herrero
+efecto_temple,assets/audio/efectos/efecto_temple.ogg,efectos,Metal en agua,1.5,2,no,1,1A,A,herrero
+efecto_fuelle,assets/audio/efectos/efecto_fuelle.ogg,efectos,Fuelle,1.2,2,no,1,1A,B,herrero
+efecto_sierra,assets/audio/efectos/efecto_sierra.ogg,efectos,Sierra,1,3,no,1,1B,B,
+efecto_telar,assets/audio/efectos/efecto_telar.ogg,efectos,Telar,1,3,no,1,1B,C,
+efecto_coser,assets/audio/efectos/efecto_coser.ogg,efectos,Coser cuero,0.8,2,no,1,1A,C,
+efecto_cocinar,assets/audio/efectos/efecto_cocinar.ogg,efectos,Cocinar,2,2,no,1,1A,B,
+efecto_comer,assets/audio/efectos/efecto_comer.ogg,efectos,Comer,0.8,3,no,1,1A,B,
+efecto_beber,assets/audio/efectos/efecto_beber.ogg,efectos,Beber,0.8,2,no,1,1A,B,
+efecto_trampa_poner,assets/audio/efectos/efecto_trampa_poner.ogg,efectos,Colocar trampa,0.8,2,no,1,1A,B,montero
+efecto_trampa_salta,assets/audio/efectos/efecto_trampa_salta.ogg,efectos,Trampa que salta,0.5,2,no,1,1A,A,montero
+efecto_cuerno_seguidme,assets/audio/efectos/efecto_cuerno_seguidme.ogg,efectos,Cuerno: seguidme,1.5,1,no,1,1B,A,
+efecto_cuerno_aguantad,assets/audio/efectos/efecto_cuerno_aguantad.ogg,efectos,Cuerno: aguantad,1.5,1,no,1,1B,A,
+efecto_cuerno_adelante,assets/audio/efectos/efecto_cuerno_adelante.ogg,efectos,Cuerno: adelante,1.5,1,no,1,1B,A,
+efecto_construir,assets/audio/efectos/efecto_construir.ogg,efectos,Construir,1,4,no,1,1B,A,
+efecto_obra_terminada,assets/audio/efectos/efecto_obra_terminada.ogg,efectos,Obra terminada,1.5,1,no,1,1B,A,
+efecto_puerta_madera,assets/audio/efectos/efecto_puerta_madera.ogg,efectos,Puerta de madera,0.8,3,no,1,1A,B,
+efecto_baul,assets/audio/efectos/efecto_baul.ogg,efectos,Baúl,0.8,2,no,1,1A,B,
+efecto_carro,assets/audio/efectos/efecto_carro.ogg,efectos,Carro rodando,3,1,no,1,1C,B,comerciante
+efecto_campana_amanecer,assets/audio/efectos/efecto_campana_amanecer.ogg,efectos,Campana del amanecer: precios nuevos,2,1,no,1,1A,A,
+efecto_campana_alarma,assets/audio/efectos/efecto_campana_alarma.ogg,efectos,Campana de alarma,2,1,no,2,2B,A,
+efecto_espada_golpe,assets/audio/efectos/efecto_espada_golpe.ogg,efectos,Espada contra carne o cuero,0.3,4,no,2,2A,A,guerrero
+efecto_metal_choque,assets/audio/efectos/efecto_metal_choque.ogg,efectos,Choque de metales,0.3,5,no,2,2A,A,guerrero
+efecto_arma_aire,assets/audio/efectos/efecto_arma_aire.ogg,efectos,Arma al aire,0.3,4,no,2,2A,A,guerrero
+efecto_bloqueo,assets/audio/efectos/efecto_bloqueo.ogg,efectos,Bloqueo con escudo,0.3,4,no,2,2A,A,guerrero
+efecto_bloqueo_justo,assets/audio/efectos/efecto_bloqueo_justo.ogg,efectos,Bloqueo justo,0.5,2,no,2,2A,A,guerrero
+efecto_arco_tensar,assets/audio/efectos/efecto_arco_tensar.ogg,efectos,Tensar arco,0.6,2,no,2,2A,B,montero
+efecto_flecha_disparo,assets/audio/efectos/efecto_flecha_disparo.ogg,efectos,Disparo de flecha,0.4,3,no,2,2A,A,montero
+efecto_flecha_impacto,assets/audio/efectos/efecto_flecha_impacto.ogg,efectos,Impacto de flecha,0.3,3,no,2,2A,A,montero
+efecto_esquivar,assets/audio/efectos/efecto_esquivar.ogg,efectos,Esquiva,0.3,3,no,2,2A,B,
+efecto_dano_recibido,assets/audio/efectos/efecto_dano_recibido.ogg,efectos,Quejido del jugador,0.4,5,no,2,2A,A,
+efecto_caida,assets/audio/efectos/efecto_caida.ogg,efectos,Caída del jugador,1,2,no,2,2A,A,
+efecto_grito,assets/audio/efectos/efecto_grito.ogg,efectos,Grito de guerra,1.2,3,no,2,2A,A,guerrero
+efecto_caballo_galope,assets/audio/efectos/efecto_caballo_galope.ogg,efectos,Galope,2,2,no,2,2C,A,caballero
+efecto_caballo_relincho,assets/audio/efectos/efecto_caballo_relincho.ogg,efectos,Relincho,1,3,no,1,1C,B,caballero
+efecto_carga_impacto,assets/audio/efectos/efecto_carga_impacto.ogg,efectos,Impacto de Carga,0.8,2,no,2,2C,A,caballero
+efecto_bendicion,assets/audio/efectos/efecto_bendicion.ogg,efectos,Bendición,2,1,no,2,2A,A,clerigo
+efecto_cura,assets/audio/efectos/efecto_cura.ogg,efectos,Cura,1.5,2,no,2,2A,A,boticario
+efecto_mortero,assets/audio/efectos/efecto_mortero.ogg,efectos,Mortero,1,2,no,2,2A,B,boticario
+efecto_eco_inicio,assets/audio/efectos/efecto_eco_inicio.ogg,efectos,Eco: aparece el pasado,2.5,1,no,3,3,A,reliquiero
+efecto_eco_fin,assets/audio/efectos/efecto_eco_fin.ogg,efectos,Eco: se desvanece,1.5,1,no,3,3,A,reliquiero
+efecto_catapulta,assets/audio/efectos/efecto_catapulta.ogg,efectos,Catapulta,2,2,no,2,2B,A,
+efecto_ariete,assets/audio/efectos/efecto_ariete.ogg,efectos,Golpe de ariete,1,3,no,2,2B,A,
+efecto_muralla_cae,assets/audio/efectos/efecto_muralla_cae.ogg,efectos,Muralla que cae,3,2,no,2,2B,A,
+efecto_multitud_vitores,assets/audio/efectos/efecto_multitud_vitores.ogg,efectos,Vítores,3,2,no,2,2C,B,rey
+animal_gallina,assets/audio/animales/animal_gallina.ogg,animales,Gallina,1,4,no,1,1A,B,
+animal_oveja,assets/audio/animales/animal_oveja.ogg,animales,Oveja,1,3,no,1,1A,B,
+animal_vaca,assets/audio/animales/animal_vaca.ogg,animales,Vaca,1,3,no,1,1B,B,
+animal_ciervo,assets/audio/animales/animal_ciervo.ogg,animales,Ciervo,1,2,no,1,1A,B,
+animal_perro,assets/audio/animales/animal_perro.ogg,animales,Perro,1,3,no,1,1B,B,
+animal_pajaros,assets/audio/animales/animal_pajaros.ogg,animales,Pájaros,1,4,no,1,1A,B,
+animal_lobo_aullido,assets/audio/animales/animal_lobo_aullido.ogg,animales,Lobo: aullido,1,3,no,2,2A,B,
+animal_lobo_ataque,assets/audio/animales/animal_lobo_ataque.ogg,animales,Lobo: ataque,1,3,no,2,2A,B,
+animal_jabali,assets/audio/animales/animal_jabali.ogg,animales,Jabalí,1,3,no,2,2A,B,
+animal_oso,assets/audio/animales/animal_oso.ogg,animales,Oso,1,3,no,2,2A,B,
+animal_guardian,assets/audio/animales/animal_guardian.ogg,animales,Guardián de piedra,1,4,no,3,3,B,
+voz_saludo,assets/audio/voces/voz_saludo.ogg,voces,"Saludo murmurado, voces grave y aguda",0.7,6,no,1,1A,C,
+voz_afirmar,assets/audio/voces/voz_afirmar.ogg,voces,"Afirmación, voces grave y aguda",0.7,6,no,1,1A,C,
+voz_negar,assets/audio/voces/voz_negar.ogg,voces,"Negación, voces grave y aguda",0.7,6,no,1,1A,C,
+voz_risa,assets/audio/voces/voz_risa.ogg,voces,"Risa, voces grave y aguda",0.7,6,no,1,1A,C,
+voz_enfado,assets/audio/voces/voz_enfado.ogg,voces,"Enfado, voces grave y aguda",0.7,6,no,1,1A,C,
+voz_dolor,assets/audio/voces/voz_dolor.ogg,voces,"Dolor, voces grave y aguda",0.7,6,no,2,2A,C,
+ui_pasar,assets/audio/interfaz/ui_pasar.ogg,interfaz,Pasar por un botón,0.4,1,no,1,0,A,
+ui_pulsar,assets/audio/interfaz/ui_pulsar.ogg,interfaz,Pulsar,0.4,1,no,1,0,A,
+ui_abrir_panel,assets/audio/interfaz/ui_abrir_panel.ogg,interfaz,Abrir panel,0.4,1,no,1,1A,A,
+ui_cerrar_panel,assets/audio/interfaz/ui_cerrar_panel.ogg,interfaz,Cerrar panel,0.4,1,no,1,1A,A,
+ui_pagina,assets/audio/interfaz/ui_pagina.ogg,interfaz,Pasar página del libro,0.4,1,no,1,1A,A,
+ui_moneda_poca,assets/audio/interfaz/ui_moneda_poca.ogg,interfaz,Pocas monedas,0.4,3,no,1,0,A,
+ui_moneda_mucha,assets/audio/interfaz/ui_moneda_mucha.ogg,interfaz,Muchas monedas,0.4,3,no,1,1A,A,
+ui_error,assets/audio/interfaz/ui_error.ogg,interfaz,Acción no posible,0.4,1,no,1,0,A,
+ui_encargo_dado,assets/audio/interfaz/ui_encargo_dado.ogg,interfaz,Encargo dado,0.4,1,no,1,0,A,
+ui_encargo_hecho,assets/audio/interfaz/ui_encargo_hecho.ogg,interfaz,Encargo cumplido,0.4,1,no,1,0,A,
+ui_mision_nueva,assets/audio/interfaz/ui_mision_nueva.ogg,interfaz,Misión nueva,0.4,1,no,1,1A,A,
+ui_mision_hecha,assets/audio/interfaz/ui_mision_hecha.ogg,interfaz,Misión cumplida,2,1,no,1,1A,A,
+ui_nivel,assets/audio/interfaz/ui_nivel.ogg,interfaz,Sube una estadística,0.4,1,no,1,1A,A,
+ui_rango,assets/audio/interfaz/ui_rango.ogg,interfaz,Asciendes de rango,2,1,no,1,1A,A,
+ui_acierto,assets/audio/interfaz/ui_acierto.ogg,interfaz,Acierto de habilidad,0.4,1,no,1,1A,A,
+ui_fallo,assets/audio/interfaz/ui_fallo.ogg,interfaz,Fallo de habilidad,0.4,1,no,1,1A,A,
+ui_aviso,assets/audio/interfaz/ui_aviso.ogg,interfaz,Aviso,0.4,1,no,1,1A,A,
+ui_guardado,assets/audio/interfaz/ui_guardado.ogg,interfaz,Partida guardada,0.4,1,no,1,1A,A,

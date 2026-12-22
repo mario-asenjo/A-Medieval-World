@@ -1,0 +1,1425 @@
+{
+  "reglas": {
+    "rango_primer_rol": "vecino",
+    "rango_segundo_rol": "maestre",
+    "segundo_rol_pasivas": 0.5,
+    "segundo_rol_redondeo": "hacia abajo, con un mínimo de 1 en valores enteros",
+    "segundo_rol_activa": false,
+    "coste_cambio_monedas": 200,
+    "cambio_dias": 1,
+    "rey_ocupa_hueco": false,
+    "tecla_habilidad": "F",
+    "boton_habilidad": "RB",
+    "grados": [
+      {
+        "grado": 1,
+        "nombre": "Aprendiz",
+        "estadistica_minima": 0,
+        "npc_produccion": 1,
+        "npc_salario": 1
+      },
+      {
+        "grado": 2,
+        "nombre": "Oficial",
+        "estadistica_minima": 25,
+        "npc_produccion": 1.1,
+        "npc_salario": 1.05
+      },
+      {
+        "grado": 3,
+        "nombre": "Maestro",
+        "estadistica_minima": 50,
+        "npc_produccion": 1.25,
+        "npc_salario": 1.15
+      },
+      {
+        "grado": 4,
+        "nombre": "Gran maestro",
+        "estadistica_minima": 75,
+        "npc_produccion": 1.4,
+        "npc_salario": 1.25
+      },
+      {
+        "grado": 5,
+        "nombre": "Leyenda",
+        "estadistica_minima": 100,
+        "npc_produccion": 1.5,
+        "npc_salario": 1.35
+      }
+    ],
+    "npc_prima_contratacion_dias": 5
+  },
+  "roles": [
+    {
+      "id": "campesino",
+      "nombre": "Campesino",
+      "grupo": "social",
+      "fase": 1,
+      "rango_minimo": "campesino",
+      "estadistica": "supervivencia",
+      "nivel_minimo": 0,
+      "coste_gremio": 0,
+      "resumen": "El rol inicial. Conoce la tierra y a su gente: vive bien del campo y siempre encuentra trabajo.",
+      "pasivas": [
+        {
+          "id": "huertos",
+          "descripcion": "Producción extra de los huertos y granjas que atiendes o posees",
+          "por_grado": [
+            20,
+            24,
+            28,
+            33,
+            40
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "tablon",
+          "descripcion": "Misiones cercanas adicionales en cada tablón",
+          "por_grado": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "unidad": "misiones"
+        }
+      ],
+      "activa": {
+        "nombre": "Echar una mano",
+        "descripcion": "Trabajas en un puesto, tuyo o ajeno, y su producción se multiplica mientras sigues allí. En un puesto ajeno cobras el valor de la mitad de lo añadido.",
+        "tecla": "mantener F junto a un puesto",
+        "aguante": 0,
+        "coste": {},
+        "enfriamiento_s": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valores": [
+          {
+            "id": "multiplicador",
+            "descripcion": "Producción del puesto",
+            "por_grado": [
+              2,
+              2.1,
+              2.2,
+              2.35,
+              2.5
+            ],
+            "unidad": "×"
+          }
+        ],
+        "limite": "Mínimo 60 s seguidos. No se acumula con Bendición."
+      },
+      "contrapartida": {
+        "descripcion": "Las misiones de nobles pagan menos",
+        "valor": -20,
+        "unidad": "%"
+      },
+      "puestos": [
+        "huerto",
+        "granja",
+        "horno",
+        "establo"
+      ],
+      "objetos": [
+        "hoz_hierro",
+        "azada_hierro",
+        "cubo",
+        "ropa_trabajo"
+      ],
+      "animaciones": [
+        "cultivar",
+        "trabajar",
+        "recoger"
+      ],
+      "npc": {
+        "descripcion": "Atiende cultivos, animales y horno.",
+        "salario_dia": 10
+      },
+      "mision_de_rol": {
+        "nombre": "Pan para todos",
+        "objetivo": "Entrega 20 de trigo y 10 panes a la panadera",
+        "recompensa_monedas": 80
+      }
+    },
+    {
+      "id": "lenador_minero",
+      "nombre": "Leñador o minero",
+      "grupo": "economico",
+      "fase": 1,
+      "rango_minimo": "vecino",
+      "estadistica": "tala o mineria",
+      "nivel_minimo": 10,
+      "coste_gremio": 0,
+      "resumen": "Saca del bosque o de la roca más que nadie. Al elegir el rol se escoge una rama; cambiarla cuesta como cambiar de rol.",
+      "pasivas": [
+        {
+          "id": "recursos",
+          "descripcion": "Recursos extra de su rama",
+          "por_grado": [
+            25,
+            30,
+            35,
+            40,
+            50
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "calidad",
+          "descripcion": "Radio en el que ve la calidad de árboles o vetas",
+          "por_grado": [
+            8,
+            10,
+            12,
+            14,
+            16
+          ],
+          "unidad": "celdas"
+        }
+      ],
+      "activa": {
+        "nombre": "Golpe maestro",
+        "descripcion": "Tres marcas de ritmo. Si aciertas las tres, terminas el árbol o la veta en la mitad de tiempo. Si fallas, sigues al ritmo normal.",
+        "tecla": "F mientras talas o picas",
+        "aguante": 15,
+        "coste": {},
+        "enfriamiento_s": [
+          20,
+          18,
+          16,
+          14,
+          12
+        ],
+        "valores": [
+          {
+            "id": "ventana",
+            "descripcion": "Margen para acertar cada marca",
+            "por_grado": [
+              0.25,
+              0.27,
+              0.3,
+              0.32,
+              0.35
+            ],
+            "unidad": "s"
+          },
+          {
+            "id": "extra",
+            "descripcion": "Unidades extra al acertar las tres",
+            "por_grado": [
+              0,
+              1,
+              1,
+              2,
+              3
+            ],
+            "unidad": "unidades"
+          }
+        ],
+        "limite": "Una vez por árbol o veta."
+      },
+      "contrapartida": {
+        "descripcion": "Sus materias primas saturan antes el mercado: cada venta baja el precio más",
+        "valor": 0.1,
+        "unidad": "puntos porcentuales por unidad"
+      },
+      "puestos": [
+        "lenera",
+        "mina",
+        "cantera",
+        "carbonera"
+      ],
+      "objetos": [
+        "hacha_piedra",
+        "hacha_hierro",
+        "hacha_acero",
+        "pico_piedra",
+        "pico_hierro",
+        "pico_acero"
+      ],
+      "animaciones": [
+        "talar",
+        "picar",
+        "recoger",
+        "trabajar"
+      ],
+      "npc": {
+        "descripcion": "Atiende leñera, mina, cantera o carbonera. En la mina cobra 15 por el riesgo.",
+        "salario_dia": 12
+      },
+      "mision_de_rol": {
+        "nombre": "El roble del puente",
+        "objetivo": "Tala un árbol grande sin fallar el ritmo, o agota tres vetas en un día",
+        "recompensa_monedas": 90
+      }
+    },
+    {
+      "id": "herrero",
+      "nombre": "Herrero",
+      "grupo": "economico",
+      "fase": 1,
+      "rango_minimo": "vecino",
+      "estadistica": "artesania",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Convierte mineral en todo lo demás. Es quien más valor añade a cada unidad.",
+      "pasivas": [
+        {
+          "id": "calidad_metal",
+          "descripcion": "Niveles de calidad extra al craftear metal",
+          "por_grado": [
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          "unidad": "niveles"
+        },
+        {
+          "id": "ahorro_carbon",
+          "descripcion": "Probabilidad de no gastar carbón",
+          "por_grado": [
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "reparar",
+          "descripcion": "Ahorro de material al reparar en una fragua",
+          "por_grado": [
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "unidad": "%"
+        }
+      ],
+      "activa": {
+        "nombre": "Temple",
+        "descripcion": "Al terminar una pieza de metal, detén la barra en la franja al rojo. Si aciertas, se ofrecen uno o más rasgos al azar y eliges uno para la pieza.",
+        "tecla": "F al terminar la pieza",
+        "aguante": 20,
+        "coste": {
+          "carbon": 1
+        },
+        "enfriamiento_s": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valores": [
+          {
+            "id": "franja",
+            "descripcion": "Anchura de la franja correcta",
+            "por_grado": [
+              12,
+              15,
+              18,
+              22,
+              26
+            ],
+            "unidad": "% de la barra"
+          },
+          {
+            "id": "opciones",
+            "descripcion": "Rasgos ofrecidos al acertar",
+            "por_grado": [
+              1,
+              1,
+              2,
+              2,
+              3
+            ],
+            "unidad": "rasgos"
+          }
+        ],
+        "limite": "Un intento por pieza. Fallar no la estropea.",
+        "rasgos": [
+          {
+            "id": "afilado",
+            "efecto": "+10 % de eficacia"
+          },
+          {
+            "id": "resistente",
+            "efecto": "+30 % de durabilidad"
+          },
+          {
+            "id": "ligero",
+            "efecto": "−15 % de aguante por uso"
+          },
+          {
+            "id": "vistoso",
+            "efecto": "+25 % de valor de venta"
+          },
+          {
+            "id": "certero",
+            "efecto": "+8 % de recurso extra o de golpe crítico"
+          }
+        ]
+      },
+      "contrapartida": {
+        "descripcion": "No crea materias primas: sin mineral y carbón no produce",
+        "valor": null,
+        "unidad": null
+      },
+      "puestos": [
+        "herreria",
+        "taller"
+      ],
+      "objetos": [
+        "martillo_herrero",
+        "lingote_hierro",
+        "lingote_acero",
+        "carbon"
+      ],
+      "animaciones": [
+        "forjar",
+        "trabajar"
+      ],
+      "npc": {
+        "descripcion": "Atiende herrería o taller, equipa a la guarnición y mejora murallas.",
+        "salario_dia": 25
+      },
+      "mision_de_rol": {
+        "nombre": "Hierro para la guardia",
+        "objetivo": "Entrega tres hachas de hierro de calidad buena o mejor",
+        "recompensa_monedas": 260
+      }
+    },
+    {
+      "id": "comerciante",
+      "nombre": "Comerciante",
+      "grupo": "economico",
+      "fase": 1,
+      "rango_minimo": "vecino",
+      "estadistica": "comercio",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Gana moviendo lo que otros producen. Vive del libro de mercado y de llegar antes del amanecer.",
+      "pasivas": [
+        {
+          "id": "margen",
+          "descripcion": "Rebaja del margen que se queda el mercader",
+          "por_grado": [
+            50,
+            55,
+            60,
+            65,
+            70
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "mochila",
+          "descripcion": "Huecos extra de mochila",
+          "por_grado": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "unidad": "huecos"
+        }
+      ],
+      "activa": {
+        "nombre": "Regateo",
+        "descripcion": "Durante el trato, tres réplicas a elegir según el humor del mercader. Si aciertas dos, el precio no se mueve durante un número de unidades.",
+        "tecla": "F en la tienda",
+        "aguante": 0,
+        "coste": {},
+        "enfriamiento_s": [
+          1440,
+          1440,
+          1440,
+          1440,
+          1440
+        ],
+        "valores": [
+          {
+            "id": "unidades",
+            "descripcion": "Unidades con el precio fijo",
+            "por_grado": [
+              20,
+              24,
+              28,
+              34,
+              40
+            ],
+            "unidad": "unidades"
+          },
+          {
+            "id": "pistas",
+            "descripcion": "Réplicas malas señaladas de antemano",
+            "por_grado": [
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            "unidad": "réplicas"
+          }
+        ],
+        "limite": "Una vez por día de juego y mercader. Fallar baja 2 de fama en ese reino."
+      },
+      "contrapartida": {
+        "descripcion": "Más probabilidad de emboscada en los caminos",
+        "valor": 50,
+        "unidad": "% más"
+      },
+      "puestos": [
+        "tienda",
+        "puerto"
+      ],
+      "objetos": [
+        "libro_mercado",
+        "mochila_cuero",
+        "mochila_viaje"
+      ],
+      "animaciones": [
+        "hablar",
+        "leer",
+        "trabajar"
+      ],
+      "npc": {
+        "descripcion": "Lleva la tienda, el puerto y las caravanas.",
+        "salario_dia": 18
+      },
+      "mision_de_rol": {
+        "nombre": "Sal por lana",
+        "objetivo": "Compra en un reino y vende en otro con 100 monedas de beneficio en un mismo día",
+        "recompensa_monedas": 200
+      }
+    },
+    {
+      "id": "guerrero",
+      "nombre": "Guerrero",
+      "grupo": "militar",
+      "fase": 2,
+      "rango_minimo": "vecino",
+      "estadistica": "combate",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Aguanta en primera línea. Sencillo de llevar y el mejor para aprender a combatir.",
+      "pasivas": [
+        {
+          "id": "dano",
+          "descripcion": "Daño cuerpo a cuerpo extra",
+          "por_grado": [
+            20,
+            22,
+            24,
+            27,
+            30
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "aguante",
+          "descripcion": "Ahorro de aguante en golpes y bloqueos",
+          "por_grado": [
+            10,
+            12,
+            14,
+            17,
+            20
+          ],
+          "unidad": "%"
+        }
+      ],
+      "activa": {
+        "nombre": "Grito",
+        "descripcion": "Aturde a los enemigos cercanos y corta sus ataques. Los de peligro 5 solo se ralentizan a la mitad.",
+        "tecla": "F",
+        "aguante": 25,
+        "coste": {},
+        "enfriamiento_s": [
+          30,
+          28,
+          26,
+          23,
+          20
+        ],
+        "valores": [
+          {
+            "id": "radio",
+            "descripcion": "Radio",
+            "por_grado": [
+              3,
+              3,
+              3.5,
+              3.5,
+              4
+            ],
+            "unidad": "celdas"
+          },
+          {
+            "id": "aturdir",
+            "descripcion": "Duración",
+            "por_grado": [
+              1.5,
+              1.7,
+              1.9,
+              2.2,
+              2.5
+            ],
+            "unidad": "s"
+          }
+        ],
+        "limite": "No afecta dos veces al mismo enemigo en 10 s."
+      },
+      "contrapartida": {
+        "descripcion": "Su equipo se desgasta más rápido",
+        "valor": 20,
+        "unidad": "%"
+      },
+      "puestos": [
+        "cuartel",
+        "torre"
+      ],
+      "objetos": [
+        "espada_hierro",
+        "hacha_guerra",
+        "maza_hierro",
+        "escudo_madera",
+        "escudo_hierro",
+        "peto_cuero",
+        "cota_malla"
+      ],
+      "animaciones": [
+        "atacar",
+        "bloquear",
+        "esquivar",
+        "gritar",
+        "dano",
+        "caer"
+      ],
+      "npc": {
+        "descripcion": "Miliciano, guardia o escolta de caravana. Salario de paz; en campaña se aplica el coste de su unidad.",
+        "salario_dia": 8
+      },
+      "mision_de_rol": {
+        "nombre": "El vado",
+        "objetivo": "Derrota a cuatro bandidos sin que caiga tu acompañante",
+        "recompensa_monedas": 220
+      }
+    },
+    {
+      "id": "montero",
+      "nombre": "Montero",
+      "grupo": "militar",
+      "fase": 1,
+      "rango_minimo": "vecino",
+      "estadistica": "supervivencia",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Caza, rastrea y explora. En la fase 1 es el rol de la naturaleza; en la 2 suma arco y emboscada.",
+      "pasivas": [
+        {
+          "id": "caza",
+          "descripcion": "Carne, cuero y pieles extra",
+          "por_grado": [
+            25,
+            30,
+            35,
+            42,
+            50
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "huellas",
+          "descripcion": "Radio en el que ve huellas",
+          "por_grado": [
+            10,
+            12,
+            14,
+            16,
+            18
+          ],
+          "unidad": "celdas"
+        },
+        {
+          "id": "peligro",
+          "descripcion": "Comarcas a la redonda cuyo peligro conoce",
+          "por_grado": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "unidad": "comarcas"
+        }
+      ],
+      "activa": {
+        "nombre": "Trampa",
+        "descripcion": "Colocas una trampa que inmoviliza a la primera presa o enemigo que la pise.",
+        "tecla": "F",
+        "aguante": 10,
+        "coste": {
+          "trampa_lazo": 1
+        },
+        "enfriamiento_s": [
+          8,
+          8,
+          7,
+          7,
+          6
+        ],
+        "valores": [
+          {
+            "id": "inmovil",
+            "descripcion": "Duración sobre enemigos",
+            "por_grado": [
+              3,
+              3.5,
+              4,
+              4.5,
+              5
+            ],
+            "unidad": "s"
+          },
+          {
+            "id": "activas",
+            "descripcion": "Trampas puestas a la vez",
+            "por_grado": [
+              2,
+              2,
+              3,
+              3,
+              4
+            ],
+            "unidad": "trampas"
+          }
+        ],
+        "limite": "Las presas pequeñas quedan atrapadas hasta un día. Con cepo de hierro retiene también a osos."
+      },
+      "contrapartida": {
+        "descripcion": "Menos daño cuerpo a cuerpo",
+        "valor": -20,
+        "unidad": "%"
+      },
+      "puestos": [
+        "cabana_caza",
+        "campo_tiro"
+      ],
+      "objetos": [
+        "trampa_lazo",
+        "cepo_hierro",
+        "cuchillo_monte",
+        "arco",
+        "flecha",
+        "mapa_comarca"
+      ],
+      "animaciones": [
+        "colocar",
+        "recoger",
+        "disparar"
+      ],
+      "npc": {
+        "descripcion": "Caza, revela comarcas vecinas y avisa de invasiones con un día más de margen.",
+        "salario_dia": 14
+      },
+      "mision_de_rol": {
+        "nombre": "Huellas en la nieve",
+        "objetivo": "Sigue un rastro de cinco huellas y captura al animal vivo",
+        "recompensa_monedas": 110
+      }
+    },
+    {
+      "id": "caballero",
+      "nombre": "Caballero",
+      "grupo": "militar",
+      "fase": 2,
+      "rango_minimo": "maestre",
+      "estadistica": "combate",
+      "nivel_minimo": 40,
+      "coste_gremio": 500,
+      "resumen": "Manda desde la silla. Fuerte en campo abierto y atado a un código de honor.",
+      "pasivas": [
+        {
+          "id": "montura",
+          "descripcion": "Penalización del terreno que ignora a caballo",
+          "por_grado": [
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "moral",
+          "descripcion": "Moral extra de los aliados cercanos",
+          "por_grado": [
+            10,
+            12,
+            14,
+            17,
+            20
+          ],
+          "unidad": "puntos"
+        },
+        {
+          "id": "radio_moral",
+          "descripcion": "Radio de esa moral",
+          "por_grado": [
+            8,
+            8,
+            9,
+            9,
+            10
+          ],
+          "unidad": "celdas"
+        }
+      ],
+      "activa": {
+        "nombre": "Carga",
+        "descripcion": "Galope en línea recta que derriba a quien encuentra. Los lanceros en guardia la detienen y te desmontan.",
+        "tecla": "F a caballo",
+        "aguante": 40,
+        "coste": {},
+        "enfriamiento_s": [
+          25,
+          23,
+          21,
+          18,
+          15
+        ],
+        "valores": [
+          {
+            "id": "distancia",
+            "descripcion": "Distancia",
+            "por_grado": [
+              6,
+              6,
+              7,
+              7,
+              8
+            ],
+            "unidad": "celdas"
+          },
+          {
+            "id": "dano",
+            "descripcion": "Daño del arma",
+            "por_grado": [
+              2.5,
+              2.6,
+              2.7,
+              2.85,
+              3
+            ],
+            "unidad": "×"
+          }
+        ],
+        "limite": "Exige 2 celdas libres para coger velocidad."
+      },
+      "contrapartida": {
+        "descripcion": "Atacar a civiles o a quien se rinde anula sus ventajas",
+        "valor": 5,
+        "unidad": "días de juego"
+      },
+      "puestos": [],
+      "objetos": [
+        "silla_montar",
+        "lanza_hierro",
+        "espada_acero",
+        "armadura_placas",
+        "estandarte"
+      ],
+      "animaciones": [
+        "montar",
+        "cargar",
+        "atacar",
+        "bloquear",
+        "senalar"
+      ],
+      "npc": {
+        "descripcion": "Lidera un pelotón: suma 10 a su moral y permite que actúe sin ti.",
+        "salario_dia": 30
+      },
+      "mision_de_rol": {
+        "nombre": "El juramento",
+        "objetivo": "Vence en duelo a un caballero y perdónale la vida",
+        "recompensa_monedas": 400
+      }
+    },
+    {
+      "id": "senescal",
+      "nombre": "Senescal",
+      "grupo": "social",
+      "fase": 1,
+      "rango_minimo": "vecino",
+      "estadistica": "liderazgo",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Consigue que las cosas se hagan sin hacerlas. El rol de quien disfruta gestionando.",
+      "pasivas": [
+        {
+          "id": "salarios",
+          "descripcion": "Reducción de salarios",
+          "por_grado": [
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "cola",
+          "descripcion": "Encargos en cola a la vez (los demás roles tienen 5)",
+          "por_grado": [
+            10,
+            14,
+            18,
+            24,
+            30
+          ],
+          "unidad": "encargos"
+        }
+      ],
+      "activa": {
+        "nombre": "Bando",
+        "descripcion": "Orden a todo el asentamiento durante un día. Se elige una de las disponibles.",
+        "tecla": "F en tu asentamiento",
+        "aguante": 0,
+        "coste": {
+          "monedas": 50
+        },
+        "enfriamiento_s": [
+          7200,
+          7200,
+          5760,
+          5760,
+          4320
+        ],
+        "valores": [
+          {
+            "id": "disponibles",
+            "descripcion": "Bandos conocidos",
+            "por_grado": [
+              2,
+              3,
+              4,
+              4,
+              4
+            ],
+            "unidad": "bandos"
+          }
+        ],
+        "limite": "Solo uno activo. Exige estar en el asentamiento.",
+        "opciones": [
+          {
+            "id": "cosecha",
+            "efecto": "+20 % en puestos de comida"
+          },
+          {
+            "id": "obras",
+            "efecto": "+30 % de velocidad de construcción"
+          },
+          {
+            "id": "fiesta",
+            "efecto": "+15 de felicidad, −50 % de producción ese día"
+          },
+          {
+            "id": "vigilia",
+            "efecto": "La guardia ve el doble de lejos y los robos cesan"
+          }
+        ]
+      },
+      "contrapartida": {
+        "descripcion": "Trabaja más despacio con sus propias manos",
+        "valor": -15,
+        "unidad": "%"
+      },
+      "puestos": [
+        "casa_consejo",
+        "embajada",
+        "academia"
+      ],
+      "objetos": [
+        "contrato",
+        "cuerno"
+      ],
+      "animaciones": [
+        "senalar",
+        "leer",
+        "hablar"
+      ],
+      "npc": {
+        "descripcion": "Gobierna cuando no estás: reasigna trabajadores, compra comida y resuelve peticiones. Sin él, un asentamiento sin dueño presente pierde 2 de felicidad al día.",
+        "salario_dia": 40
+      },
+      "mision_de_rol": {
+        "nombre": "Cuentas claras",
+        "objetivo": "Completa cinco encargos hechos por otras personas en un mismo día",
+        "recompensa_monedas": 150
+      }
+    },
+    {
+      "id": "rey",
+      "nombre": "Rey",
+      "grupo": "social",
+      "fase": 2,
+      "rango_minimo": "rey",
+      "estadistica": "liderazgo",
+      "nivel_minimo": 60,
+      "coste_gremio": 0,
+      "resumen": "Es un cargo y no ocupa hueco de rol: al coronarte se suma a los que ya tengas. Un rey herrero sigue siendo herrero.",
+      "pasivas": [
+        {
+          "id": "impuesto",
+          "descripcion": "Impuesto máximo sobre los ingresos de tus comarcas",
+          "por_grado": [
+            15,
+            16,
+            17,
+            18,
+            20
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "tratados",
+          "descripcion": "Tratados activos a la vez",
+          "por_grado": [
+            2,
+            3,
+            3,
+            4,
+            5
+          ],
+          "unidad": "tratados"
+        }
+      ],
+      "activa": {
+        "nombre": "Decreto",
+        "descripcion": "Una ley para todo el reino. Dura una estación y sustituye a la anterior.",
+        "tecla": "F en el salón del trono",
+        "aguante": 0,
+        "coste": {
+          "monedas": 500
+        },
+        "enfriamiento_s": [
+          14400,
+          14400,
+          14400,
+          14400,
+          14400
+        ],
+        "valores": [
+          {
+            "id": "leyes",
+            "descripcion": "Leyes entre las que puedes elegir",
+            "por_grado": [
+              3,
+              4,
+              5,
+              6,
+              6
+            ],
+            "unidad": "leyes"
+          }
+        ],
+        "limite": "Una ley activa por estación (10 días).",
+        "opciones": [
+          {
+            "id": "mercado_franco",
+            "efecto": "Los mercaderes extranjeros traen +30 % de género; impuestos −5 puntos"
+          },
+          {
+            "id": "leva",
+            "efecto": "La milicia no cobra; felicidad −10"
+          },
+          {
+            "id": "grano_real",
+            "efecto": "Nadie pasa hambre: el tesoro paga la comida que falte"
+          },
+          {
+            "id": "caminos",
+            "efecto": "Los caminos dan +15 % de velocidad; 100 monedas al día"
+          },
+          {
+            "id": "perdon",
+            "efecto": "Se borran delitos; fama +10 con el pueblo, −10 con la nobleza"
+          },
+          {
+            "id": "veda",
+            "efecto": "Los recursos se regeneran al doble; producción de leñeras y caza −30 %"
+          }
+        ]
+      },
+      "contrapartida": {
+        "descripcion": "Si te ausentas más de 5 días sin senescal, el reino pierde felicidad. Eres objetivo de asesinos",
+        "valor": -5,
+        "unidad": "felicidad al día"
+      },
+      "puestos": [],
+      "objetos": [
+        "orden_real",
+        "tratado",
+        "armadura_regia",
+        "corona_antigua"
+      ],
+      "animaciones": [
+        "senalar",
+        "hablar",
+        "leer"
+      ],
+      "npc": {
+        "descripcion": "No se contrata: se vasalla. Paga el 10 % de sus ingresos y acude con la mitad de su ejército.",
+        "salario_dia": null
+      },
+      "mision_de_rol": {
+        "nombre": "La corona",
+        "objetivo": "Cumple los requisitos de coronación",
+        "recompensa_monedas": 0
+      }
+    },
+    {
+      "id": "clerigo",
+      "nombre": "Clérigo",
+      "grupo": "religioso",
+      "fase": 2,
+      "rango_minimo": "vecino",
+      "estadistica": "fe",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Mantiene encendida la Lumbre y unida a la gente. Convierte un asentamiento correcto en uno feliz.",
+      "pasivas": [
+        {
+          "id": "felicidad",
+          "descripcion": "Felicidad extra de tu asentamiento",
+          "por_grado": [
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          "unidad": "puntos"
+        },
+        {
+          "id": "revueltas",
+          "descripcion": "Reducción de la probabilidad de revuelta",
+          "por_grado": [
+            30,
+            35,
+            40,
+            45,
+            50
+          ],
+          "unidad": "%"
+        }
+      ],
+      "activa": {
+        "nombre": "Bendición",
+        "descripcion": "Un puesto o un pelotón rinde más durante un día. En un pelotón suma daño y moral.",
+        "tecla": "F junto al puesto o pelotón",
+        "aguante": 0,
+        "coste": {
+          "vela": 1,
+          "incienso": 1
+        },
+        "enfriamiento_s": [
+          1440,
+          1440,
+          1440,
+          1440,
+          1440
+        ],
+        "valores": [
+          {
+            "id": "rendimiento",
+            "descripcion": "Producción o daño extra",
+            "por_grado": [
+              25,
+              27,
+              29,
+              32,
+              35
+            ],
+            "unidad": "%"
+          },
+          {
+            "id": "objetivos",
+            "descripcion": "Bendiciones activas a la vez",
+            "por_grado": [
+              1,
+              1,
+              1,
+              2,
+              2
+            ],
+            "unidad": "objetivos"
+          }
+        ],
+        "limite": "No se acumula con Echar una mano."
+      },
+      "contrapartida": {
+        "descripcion": "No puede cobrar misiones religiosas: vive de donativos",
+        "valor": 5,
+        "unidad": "monedas al día por cada 10 habitantes"
+      },
+      "puestos": [
+        "capilla"
+      ],
+      "objetos": [
+        "vela",
+        "incienso",
+        "incensario",
+        "amuleto_lumbre"
+      ],
+      "animaciones": [
+        "rezar",
+        "hablar"
+      ],
+      "npc": {
+        "descripcion": "Atiende la capilla, celebra ritos y media en revueltas.",
+        "salario_dia": 8
+      },
+      "mision_de_rol": {
+        "nombre": "Que no se apague",
+        "objetivo": "Lleva una llama encendida entre dos hogueras sin que se apague",
+        "recompensa_monedas": 180
+      }
+    },
+    {
+      "id": "boticario",
+      "nombre": "Boticario",
+      "grupo": "religioso",
+      "fase": 2,
+      "rango_minimo": "vecino",
+      "estadistica": "fe",
+      "nivel_minimo": 15,
+      "coste_gremio": 0,
+      "resumen": "Cura, previene y viaja a por ingredientes. El mejor compañero de cualquier grupo.",
+      "pasivas": [
+        {
+          "id": "comida",
+          "descripcion": "Curación extra al comer",
+          "por_grado": [
+            50,
+            55,
+            60,
+            70,
+            80
+          ],
+          "unidad": "%"
+        },
+        {
+          "id": "lote",
+          "descripcion": "Probabilidad de crear un remedio extra",
+          "por_grado": [
+            20,
+            25,
+            30,
+            40,
+            50
+          ],
+          "unidad": "%"
+        }
+      ],
+      "activa": {
+        "nombre": "Cura de campo",
+        "descripcion": "Levanta a un aliado caído tras una canalización que se interrumpe si te golpean. Si no hay caídos, cura a quien elijas.",
+        "tecla": "mantener F",
+        "aguante": 20,
+        "coste": {
+          "remedio": 1
+        },
+        "enfriamiento_s": [
+          45,
+          40,
+          36,
+          30,
+          25
+        ],
+        "valores": [
+          {
+            "id": "vida",
+            "descripcion": "Vida con la que se levanta",
+            "por_grado": [
+              30,
+              35,
+              40,
+              50,
+              60
+            ],
+            "unidad": "%"
+          },
+          {
+            "id": "tiempo",
+            "descripcion": "Canalización",
+            "por_grado": [
+              4,
+              3.7,
+              3.4,
+              3,
+              2.5
+            ],
+            "unidad": "s"
+          }
+        ],
+        "limite": "Un aliado puede ser levantado dos veces por combate."
+      },
+      "contrapartida": {
+        "descripcion": "Sus mejores recetas piden plantas de varios reinos",
+        "valor": null,
+        "unidad": null
+      },
+      "puestos": [
+        "enfermeria"
+      ],
+      "objetos": [
+        "mortero",
+        "hierbas",
+        "remedio",
+        "unguento",
+        "antidoto",
+        "tonico"
+      ],
+      "animaciones": [
+        "curar",
+        "recoger",
+        "trabajar"
+      ],
+      "npc": {
+        "descripcion": "Atiende la enfermería, reduce a la mitad las bajas permanentes y frena epidemias.",
+        "salario_dia": 20
+      },
+      "mision_de_rol": {
+        "nombre": "Fiebre en el molino",
+        "objetivo": "Prepara cuatro remedios y llévalos antes del anochecer",
+        "recompensa_monedas": 160
+      }
+    },
+    {
+      "id": "reliquiero",
+      "nombre": "Reliquiero",
+      "grupo": "religioso",
+      "fase": 3,
+      "rango_minimo": "maestre",
+      "estadistica": "fe",
+      "nivel_minimo": 35,
+      "coste_gremio": 500,
+      "resumen": "Lee las ruinas. Es el rol de la exploración y la llave de la Corona Hundida.",
+      "pasivas": [
+        {
+          "id": "ruinas",
+          "descripcion": "Distancia a la que detecta ruinas",
+          "por_grado": [
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          "unidad": "comarcas"
+        },
+        {
+          "id": "lectura",
+          "descripcion": "Inscripciones que puede leer",
+          "por_grado": [
+            40,
+            55,
+            70,
+            85,
+            100
+          ],
+          "unidad": "%"
+        }
+      ],
+      "activa": {
+        "nombre": "Eco",
+        "descripcion": "Muestra cómo era el lugar: aparecen puentes, puertas y pasos ocultos que se pueden cruzar mientras dura.",
+        "tecla": "F entre ruinas",
+        "aguante": 20,
+        "coste": {},
+        "enfriamiento_s": [
+          60,
+          55,
+          50,
+          45,
+          40
+        ],
+        "valores": [
+          {
+            "id": "radio",
+            "descripcion": "Radio",
+            "por_grado": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "unidad": "celdas"
+          },
+          {
+            "id": "duracion",
+            "descripcion": "Duración",
+            "por_grado": [
+              8,
+              9,
+              10,
+              12,
+              15
+            ],
+            "unidad": "s"
+          }
+        ],
+        "limite": "Si termina mientras cruzas, vuelves al último suelo firme sin daño."
+      },
+      "contrapartida": {
+        "descripcion": "Cada reliquia que llevas te frena y puede atraer a un buscador rival",
+        "valor": -5,
+        "unidad": "% de velocidad por reliquia, hasta −20 %; 10 % diario de atraer rival"
+      },
+      "puestos": [
+        "casa_reliquias"
+      ],
+      "objetos": [
+        "cincel_reliquias",
+        "farol",
+        "fragmento_inscripcion",
+        "reliquia_menor",
+        "reliquia_mayor"
+      ],
+      "animaciones": [
+        "eco",
+        "leer",
+        "recoger"
+      ],
+      "npc": {
+        "descripcion": "Restaura ruinas de tu reino y atrae peregrinos.",
+        "salario_dia": 30
+      },
+      "mision_de_rol": {
+        "nombre": "La puerta que ya no está",
+        "objetivo": "Cruza un puente desaparecido usando Eco",
+        "recompensa_monedas": 350
+      }
+    }
+  ]
+}
